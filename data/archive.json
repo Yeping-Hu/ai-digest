@@ -1,7 +1,250 @@
 {
-  "generatedAt": "2026-12-08T04:34:41.888Z",
-  "count": 1152,
+  "generatedAt": "2026-12-08T05:38:27.823Z",
+  "count": 1157,
   "items": [
+    {
+      "id": "article:79cdecd955bd0b919cb7c227",
+      "source": "Latent Space AINews",
+      "sourceGroup": "Latent Space",
+      "sourceType": "curated",
+      "sourcePriority": 0.86,
+      "sourceTags": [
+        "Latent Space AINews"
+      ],
+      "kind": "blog",
+      "author": "swyx .ai",
+      "subtitle": "Latent Space",
+      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+      "text": "",
+      "excerpt": "The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year. On our best-papers episode with alphaXiv , we asked everyone for the one paper they’d send a friend from this year’s reading. Five people, four picks. Rehaan Ahmad picked Finetuning with Sampling . The authors adapt expert examples to look more like what the model would produce, then use those examples for supervised fine-tuning. Lino Le Van picked LeJEPA . It learns representations by predicting one view of an input from another in embedding space and gives those embeddings a simple Gaussian target distribution. Daniel Kim and I both picked Recursive Language Models . Give the model a REPL and it can write code to inspect a long input and call itself on smaller pieces. Vibhu Sapra picked Xiaomi’s MiMo-V2.6 for the chance to see the training curves from a large reinforcement learning run. The episode notes collect the papers by topic. If you’re in Sydney, alphaXiv’s conference index is handy for finding posters. As for the rest of the NeurIPS papers, Han Xiao’s photo from the ICC’s Vista Point gives you a sense of the scale of poster sessions. View post on X ↗ Our read from AIE and NeurIPS Sydney is that the research conversation has swung back toward how models are built and trained. Diffusion architectures, pretraining and midtraining, and interpretability kept coming up. So did continual learning, looped transformers, recursive agents, and t he Platonic Representation Hypothesis . View post on X ↗ While there is lots of pretrain/midtrain discussi…",
+      "contentLength": 44638,
+      "summary": "The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year. On our best-papers episode with alphaXiv , we asked everyone for the one paper they’d send a friend from this year’s reading. Five people, four picks. Rehaan Ahmad picked Finetuning with Sampling . The authors adapt expert examples to look more like what the model would produce, then use those examples for supervised fine-tuning. Lino Le Van picked LeJEPA . It learns representations by predicting one view of an input from another in embedding space and gives those embeddings a simple Gaussian target distribution. Daniel Kim and I both picked Recursive Language Models . Give the model a REPL and it can write code to inspect a long input and call itself on smaller pieces. Vibhu Sapra picked Xiaomi’s MiMo-V2.6 for the chance to see the training curves from a large reinforcement learning run. The episode notes collect the papers by topic. If you’re in Sydney, alphaXiv’s conference index is handy for finding posters. As for the rest of the NeurIPS papers, Han Xiao’s photo from the ICC’s Vista Point gives you a sense of the scale of poster sessions. View post on X ↗ Our read from AIE and NeurIPS Sydney is that the research conversation has swung back toward how models are built and trained. Diffusion architectures, pretraining and midtraining, and interpretability kept coming up. So did continual learning, looped transformers, recursive agents, and t he Platonic Representation Hypothesis . View post on X ↗ While there is lots of pretrain/midtrain discussi…",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
+      "canonicalUrl": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
+      "ts": 1796704012000,
+      "likes": 0,
+      "full": false,
+      "categories": [
+        "ainews: weekday roundups"
+      ],
+      "fullSummary": "",
+      "editorial": {
+        "summaryZh": "",
+        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 82/100。",
+        "evidenceZh": "The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year. On our best-papers episode with alphaXiv , we asked everyone for the one paper they’d send a…",
+        "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
+        "chineseAudienceGapZh": "适合用来发现趋势，但创作前应回到它引用的原始来源核实。",
+        "rednoteAngleZh": "用一个具体任务画出「AI 在哪里决策、人在哪里介入」的步骤图。",
+        "topics": [
+          "agents",
+          "science",
+          "research",
+          "interpretability"
+        ],
+        "processedAt": "2026-12-08T05:38:27.822Z",
+        "model": "local-fallback"
+      },
+      "firstSeen": 1796708305354,
+      "signals": {
+        "localScore": 82,
+        "reasons": [
+          "curated source +8",
+          "fresh +15",
+          "topic fit +28",
+          "visualizable +8"
+        ],
+        "topics": [
+          "agents",
+          "science",
+          "research",
+          "interpretability"
+        ]
+      }
+    },
+    {
+      "id": "article:7945d83fb147ec41f812a647",
+      "source": "Simon Willison",
+      "sourceGroup": "Simon Willison",
+      "sourceType": "independent",
+      "sourcePriority": 0.94,
+      "sourceTags": [
+        "Simon Willison"
+      ],
+      "kind": "blog",
+      "author": "Simon Willison",
+      "subtitle": "Simon Willison",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "text": "",
+      "excerpt": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. Tags: youtube , ai , datasette , openai , generative-ai , llms , llm , datasette-agent",
+      "contentLength": 1241,
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\ --model Qwen4-35B-A3B \\ 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. Tags: youtube , ai , datasette , openai , generative-ai , llms , llm , datasette-agent",
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/7/llm",
+      "ts": 1796687852000,
+      "likes": 0,
+      "full": false,
+      "categories": [
+        "youtube",
+        "ai",
+        "datasette",
+        "openai",
+        "generative-ai",
+        "llms",
+        "llm",
+        "datasette-agent"
+      ],
+      "fullSummary": "",
+      "editorial": {
+        "summaryZh": "",
+        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 79/100。",
+        "evidenceZh": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem,…",
+        "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
+        "chineseAudienceGapZh": "这类一手实验和经验总结在中文内容中通常传播较慢。",
+        "rednoteAngleZh": "用一个具体任务画出「AI 在哪里决策、人在哪里介入」的步骤图。",
+        "topics": [
+          "agents",
+          "reasoning",
+          "open-source",
+          "multimodal"
+        ],
+        "processedAt": "2026-12-08T05:38:27.822Z",
+        "model": "local-fallback"
+      },
+      "firstSeen": 1796708305354,
+      "signals": {
+        "localScore": 79,
+        "reasons": [
+          "independent source +12",
+          "fresh +15",
+          "topic fit +25",
+          "visualizable +4"
+        ],
+        "topics": [
+          "agents",
+          "reasoning",
+          "open-source",
+          "multimodal"
+        ]
+      }
+    },
+    {
+      "id": "article:943b9bb16b67f25b746ec1f6",
+      "source": "Latent Space AINews",
+      "sourceGroup": "Latent Space",
+      "sourceType": "curated",
+      "sourcePriority": 0.86,
+      "sourceTags": [
+        "Latent Space AINews"
+      ],
+      "kind": "blog",
+      "author": "Latent.Space",
+      "subtitle": "Latent Space",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "text": "",
+      "excerpt": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when the batch size stays at one ? We visited Fred Parietti , cofounder and CEO of Multiply Labs, to see the robots he’s building to answer that question. Fred earned his robotics PhD at MIT and started out building robots for personalized capsules with pharmaceutical scientist Alice Melocchi. MIT tells their origin story here. Watch the factory tour on YouTube if you can. Once you see the equipment the robots have to reach, Fred’s insistence on two arms, wheels and zero legs makes a lot of sense. How much AI does a robotics company actually need? Fred says the team can hand-code most of the work. The last 5–10% of unusual tasks are where learning from demonstrations pays off. But give an expert a joystick and you change the very behavior you want the robot to learn. A camera captures less information and lets the expert work as usual. Fred makes the case for taking that trade. Who gets the savings? Multiply charges for usage, so it has a stake in how many patients its customers can serve. Fred wants a treatment that costs as much as a house to cost as much as a car. His $50,000 figure is a goal. We ask what it would take for lower manufacturing costs to reach patients. In this episode 00:00 How many demonstrations does a robot need? 01:29 Inside Multiply Labs’ robotic factory 09:00 Why charge for usage in manufacturing? 12:30 “Our…",
+      "contentLength": 2196,
+      "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when the batch size stays at one ? We visited Fred Parietti , cofounder and CEO of Multiply Labs, to see the robots he’s building to answer that question. Fred earned his robotics PhD at MIT and started out building robots for personalized capsules with pharmaceutical scientist Alice Melocchi. MIT tells their origin story here. Watch the factory tour on YouTube if you can. Once you see the equipment the robots have to reach, Fred’s insistence on two arms, wheels and zero legs makes a lot of sense. How much AI does a robotics company actually need? Fred says the team can hand-code most of the work. The last 5–10% of unusual tasks are where learning from demonstrations pays off. But give an expert a joystick and you change the very behavior you want the robot to learn. A camera captures less information and lets the expert work as usual. Fred makes the case for taking that trade. Who gets the savings? Multiply charges for usage, so it has a stake in how many patients its customers can serve. Fred wants a treatment that costs as much as a house to cost as much as a car. His $50,000 figure is a goal. We ask what it would take for lower manufacturing costs to reach patients. In this episode 00:00 How many demonstrations does a robot need? 01:29 Inside Multiply Labs’ robotic factory 09:00 Why charge for usage in manufacturing? 12:30 “Our…",
+      "url": "https://latent.space/p/multiply",
+      "canonicalUrl": "https://latent.space/p/multiply",
+      "ts": 1796683443000,
+      "likes": 0,
+      "full": false,
+      "categories": [],
+      "fullSummary": "",
+      "editorial": {
+        "summaryZh": "",
+        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 60/100。",
+        "evidenceZh": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the ec…",
+        "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
+        "chineseAudienceGapZh": "适合用来发现趋势，但创作前应回到它引用的原始来源核实。",
+        "rednoteAngleZh": "提炼一个反常识观点，用同一案例展示它如何改变实际工作方式。",
+        "topics": [
+          "robotics"
+        ],
+        "processedAt": "2026-12-08T05:38:27.823Z",
+        "model": "local-fallback"
+      },
+      "firstSeen": 1796708305354,
+      "signals": {
+        "localScore": 60,
+        "reasons": [
+          "curated source +8",
+          "fresh +15",
+          "topic fit +6",
+          "visualizable +8"
+        ],
+        "topics": [
+          "robotics"
+        ]
+      }
+    },
+    {
+      "id": "article:6a8fb3d375a1a5028528c588",
+      "source": "Simon Willison",
+      "sourceGroup": "Simon Willison",
+      "sourceType": "independent",
+      "sourcePriority": 0.94,
+      "sourceTags": [
+        "Simon Willison"
+      ],
+      "kind": "blog",
+      "author": "Simon Willison",
+      "subtitle": "Simon Willison",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "text": "",
+      "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Tags: projects , yout…",
+      "contentLength": 1684,
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Tags: projects , yout…",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "ts": 1796680016000,
+      "likes": 0,
+      "full": false,
+      "categories": [
+        "projects",
+        "youtube",
+        "ai",
+        "generative-ai",
+        "llms",
+        "cohere",
+        "vibe-coding",
+        "claude-code",
+        "speech-to-text"
+      ],
+      "fullSummary": "",
+      "editorial": {
+        "summaryZh": "",
+        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 83/100。",
+        "evidenceZh": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for…",
+        "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
+        "chineseAudienceGapZh": "这类一手实验和经验总结在中文内容中通常传播较慢。",
+        "rednoteAngleZh": "不要只报模型名，比较它对普通用户或研究工作流真正新增了什么。",
+        "topics": [
+          "coding",
+          "open-source",
+          "multimodal",
+          "model-release"
+        ],
+        "processedAt": "2026-12-08T05:38:27.822Z",
+        "model": "local-fallback"
+      },
+      "firstSeen": 1796708305354,
+      "signals": {
+        "localScore": 83,
+        "reasons": [
+          "independent source +12",
+          "fresh +15",
+          "topic fit +23",
+          "visualizable +8"
+        ],
+        "topics": [
+          "coding",
+          "open-source",
+          "multimodal",
+          "model-release"
+        ]
+      }
+    },
     {
       "id": "yt:ijF-QqQzsZM",
       "source": "AI Engineer",
@@ -33,14 +276,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "uploaded",
       "likes": 48,
-      "views": 9529,
+      "views": 10148,
       "duration": "",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1796529139872,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.828Z",
       "fullSummaryStatus": "not_ready",
       "fullSummaryErrorCode": "youtube_live",
       "fullSummaryRetryAt": "2026-12-07T22:00:00.000Z",
@@ -62,6 +305,76 @@
       "summaryZh": "AI Engineer Sydney 2026 大会第二天议程，重点讨论开源 AI 的现状、Agent 架构及 AI 时代的工作方式。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-12-06T03:52:28.283Z"
+    },
+    {
+      "id": "yt:AnUH-wLTizU",
+      "source": "AI Engineer",
+      "sourceGroup": "AI Engineer",
+      "sourceType": "curated",
+      "sourcePriority": 0.75,
+      "sourceTags": [
+        "AI Engineer"
+      ],
+      "kind": "youtube",
+      "author": "AI Engineer",
+      "subtitle": "YouTube",
+      "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+      "text": "",
+      "excerpt": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses the cost of orchestration, and why every new model is a reason to retest the tools and instructions around it. Speaker info: - https://www.philschmid.de/ - https://github.com/philschmid - https://www.philschmid.de/code-mode Timestamps: 0:00 - Introduction 1:35 - How models learn agentic work 2:52 - Rebuilding the harness around Bash 5:42 - Shorter system prompts 6:18 - Comparing harness accuracy and cost 9:11 - Demos: structured tools versus Bash 11:11 - Why stronger models chain more commands 13:10 - Measuring token efficiency 13:58 - Code Mode, MCP and what comes next",
+      "summary": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses the cost of orchestration, and why every new model is a reason to retest the tools and instructions around it. Speaker info: - https://www.philschmid.de/ - https://github.com/philschmid - https://www.philschmid.de/code-mode Timestamps: 0:00 - Introduction 1:35 - How models learn agentic work 2:52 - Rebuilding the harness around Bash 5:42 - Shorter system prompts 6:18 - Comparing harness accuracy and cost 9:11 - Demos: structured tools versus Bash 11:11 - Why stronger models chain more commands 13:10 - Measuring token efficiency 13:58 - Code Mode, MCP and what comes next",
+      "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+      "canonicalUrl": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+      "videoId": "AnUH-wLTizU",
+      "ts": 1796673611000,
+      "publishedAt": "2026-12-07T20:00:11.000Z",
+      "youtubePublishedAt": "2026-12-07T20:00:11.000Z",
+      "playlistVideoPublishedAt": "2026-12-07T20:00:11.000Z",
+      "playlistAddedAt": "2026-12-07T20:00:11.000Z",
+      "youtubeState": "available",
+      "liveBroadcastContent": "none",
+      "scheduledStartTime": "",
+      "actualStartTime": "",
+      "actualEndTime": "",
+      "youtubeUploadStatus": "processed",
+      "likes": 515,
+      "views": 52625,
+      "duration": "16:00",
+      "full": false,
+      "categories": [],
+      "fullSummary": "",
+      "editorial": {
+        "summaryZh": "",
+        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 86/100。",
+        "evidenceZh": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how s…",
+        "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
+        "chineseAudienceGapZh": "适合用来发现趋势，但创作前应回到它引用的原始来源核实。",
+        "rednoteAngleZh": "用一个具体任务画出「AI 在哪里决策、人在哪里介入」的步骤图。",
+        "topics": [
+          "agents",
+          "workflow",
+          "coding",
+          "model-release"
+        ],
+        "processedAt": "2026-12-08T05:38:27.822Z",
+        "model": "local-fallback"
+      },
+      "firstSeen": 1796708305354,
+      "availabilityUpdatedAt": "2026-12-08T05:38:27.470Z",
+      "signals": {
+        "localScore": 86,
+        "reasons": [
+          "curated source +8",
+          "fresh +15",
+          "topic fit +28",
+          "visualizable +12"
+        ],
+        "topics": [
+          "agents",
+          "workflow",
+          "coding",
+          "model-release"
+        ]
+      }
     },
     {
       "id": "yt:BLXKd0IUqM8",
@@ -93,15 +406,15 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 87,
-      "views": 11171,
+      "likes": 88,
+      "views": 11528,
       "duration": "24:05",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": {
         "summaryZh": "",
-        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 75/100。",
+        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 76/100。",
         "evidenceZh": "A migration can compile, pass tests and still leave two incompatible ways of doing everything. Justin Poehnelt shows how he used static analysis rules, shrinking ignore lists and temporary skills to finish an Effect mig…",
         "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
         "chineseAudienceGapZh": "适合用来发现趋势，但创作前应回到它引用的原始来源核实。",
@@ -110,13 +423,13 @@
           "agents",
           "evaluation"
         ],
-        "processedAt": "2026-12-07T16:50:02.707Z",
+        "processedAt": "2026-12-08T05:38:27.823Z",
         "model": "local-fallback"
       },
       "firstSeen": 1796662199241,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.675Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.828Z",
       "signals": {
-        "localScore": 75,
+        "localScore": 76,
         "reasons": [
           "curated source +8",
           "fresh +15",
@@ -126,6 +439,64 @@
         "topics": [
           "agents",
           "evaluation"
+        ]
+      }
+    },
+    {
+      "id": "article:d21e7b97af18e764c9bd7279",
+      "source": "Simon Willison",
+      "sourceGroup": "Simon Willison",
+      "sourceType": "independent",
+      "sourcePriority": 0.94,
+      "sourceTags": [
+        "Simon Willison"
+      ],
+      "kind": "blog",
+      "author": "Simon Willison",
+      "subtitle": "Simon Willison",
+      "title": "datasette-llm 0.3a0",
+      "text": "",
+      "excerpt": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette",
+      "contentLength": 440,
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "ts": 1796627021000,
+      "likes": 0,
+      "full": false,
+      "categories": [
+        "llm",
+        "datasette"
+      ],
+      "fullSummary": "",
+      "editorial": {
+        "summaryZh": "",
+        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 67/100。",
+        "evidenceZh": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority.…",
+        "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
+        "chineseAudienceGapZh": "这类一手实验和经验总结在中文内容中通常传播较慢。",
+        "rednoteAngleZh": "不要只报模型名，比较它对普通用户或研究工作流真正新增了什么。",
+        "topics": [
+          "open-source",
+          "multimodal",
+          "model-release"
+        ],
+        "processedAt": "2026-12-08T05:38:27.823Z",
+        "model": "local-fallback"
+      },
+      "firstSeen": 1796708305354,
+      "signals": {
+        "localScore": 67,
+        "reasons": [
+          "independent source +12",
+          "fresh +15",
+          "topic fit +16",
+          "visualizable +4"
+        ],
+        "topics": [
+          "open-source",
+          "multimodal",
+          "model-release"
         ]
       }
     },
@@ -173,10 +544,10 @@
       },
       "firstSeen": 1796662199241,
       "signals": {
-        "localScore": 62,
+        "localScore": 59,
         "reasons": [
           "independent source +12",
-          "fresh +15",
+          "fresh +12",
           "topic fit +8",
           "visualizable +4"
         ],
@@ -319,7 +690,7 @@
       "fullSummary": "",
       "editorial": {
         "summaryZh": "",
-        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 72/100。",
+        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 69/100。",
         "evidenceZh": "Such a huge opportunity in the implementation layer of AI right now. Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them,…",
         "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
         "chineseAudienceGapZh": "需要先确认是否有更权威的原始来源，再决定是否创作。",
@@ -329,15 +700,15 @@
           "workflow",
           "science"
         ],
-        "processedAt": "2026-12-07T16:50:02.707Z",
+        "processedAt": "2026-12-08T05:38:27.823Z",
         "model": "local-fallback"
       },
       "firstSeen": 1796662199241,
       "signals": {
-        "localScore": 72,
+        "localScore": 69,
         "reasons": [
           "community source +5",
-          "fresh +15",
+          "fresh +12",
           "topic fit +24",
           "visualizable +8"
         ],
@@ -441,10 +812,10 @@
       },
       "firstSeen": 1796662199241,
       "signals": {
-        "localScore": 56,
+        "localScore": 53,
         "reasons": [
           "official source +15",
-          "fresh +15",
+          "fresh +12",
           "topic fit +8"
         ],
         "topics": [
@@ -491,10 +862,10 @@
       },
       "firstSeen": 1796662199241,
       "signals": {
-        "localScore": 40,
+        "localScore": 37,
         "reasons": [
           "community source +5",
-          "fresh +15",
+          "fresh +12",
           "topic fit +5"
         ],
         "topics": [
@@ -651,14 +1022,14 @@
       "actualEndTime": "2026-12-07T03:32:57.000Z",
       "youtubeUploadStatus": "processed",
       "likes": 105,
-      "views": 18563,
+      "views": 18654,
       "duration": "2:17:35",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1796511933093,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.675Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.828Z",
       "fullSummaryStatus": "",
       "fullSummaryErrorCode": "",
       "fullSummaryRetryAt": "",
@@ -747,10 +1118,10 @@
       },
       "firstSeen": 1796662199241,
       "signals": {
-        "localScore": 55,
+        "localScore": 52,
         "reasons": [
           "community source +5",
-          "fresh +15",
+          "fresh +12",
           "topic fit +16",
           "visualizable +4"
         ],
@@ -790,8 +1161,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 107,
-      "views": 13435,
+      "likes": 108,
+      "views": 13532,
       "duration": "26:12",
       "full": false,
       "categories": [],
@@ -812,7 +1183,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796598870424,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.675Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 74,
         "reasons": [
@@ -951,10 +1322,10 @@
       },
       "firstSeen": 1796662199241,
       "signals": {
-        "localScore": 44,
+        "localScore": 41,
         "reasons": [
           "community source +5",
-          "fresh +15",
+          "fresh +12",
           "topic fit +8"
         ],
         "topics": [
@@ -1030,10 +1401,10 @@
       },
       "firstSeen": 1796662199241,
       "signals": {
-        "localScore": 63,
+        "localScore": 60,
         "reasons": [
           "community source +5",
-          "fresh +15",
+          "fresh +12",
           "topic fit +19",
           "visualizable +8"
         ],
@@ -1102,7 +1473,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 228,
-      "views": 32989,
+      "views": 33183,
       "duration": "24:32",
       "full": false,
       "categories": [],
@@ -1126,7 +1497,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796566655112,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.675Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 90,
         "reasons": [
@@ -1895,8 +2266,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 199,
-      "views": 27258,
+      "likes": 200,
+      "views": 27363,
       "duration": "1:00:23",
       "full": false,
       "categories": [],
@@ -1920,7 +2291,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796511933093,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.675Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 91,
         "reasons": [
@@ -2245,7 +2616,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 99,
-      "views": 13501,
+      "views": 13588,
       "duration": "13:58",
       "full": false,
       "categories": [],
@@ -2265,7 +2636,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796479816879,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.675Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 64,
         "reasons": [
@@ -2740,7 +3111,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 155,
-      "views": 17654,
+      "views": 17688,
       "duration": "27:22",
       "full": false,
       "categories": [],
@@ -2760,7 +3131,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796443999001,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.675Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 72,
         "reasons": [
@@ -3069,8 +3440,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 281,
-      "views": 46493,
+      "likes": 284,
+      "views": 46646,
       "duration": "1:01:25",
       "full": false,
       "categories": [],
@@ -3092,7 +3463,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796428148248,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.675Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 89,
         "reasons": [
@@ -3831,8 +4202,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 278,
-      "views": 27861,
+      "likes": 281,
+      "views": 27943,
       "duration": "23:32",
       "full": false,
       "categories": [],
@@ -3852,7 +4223,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796428148248,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 62,
         "reasons": [
@@ -4251,14 +4622,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 144,
-      "views": 22667,
+      "views": 22685,
       "duration": "11:42",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1796363426765,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 61,
         "reasons": [
@@ -4866,8 +5237,8 @@
       "actualStartTime": "2026-12-03T20:00:08.000Z",
       "actualEndTime": "2026-12-03T21:02:25.000Z",
       "youtubeUploadStatus": "processed",
-      "likes": 1105,
-      "views": 78082,
+      "likes": 1107,
+      "views": 78344,
       "duration": "1:01:19",
       "full": false,
       "categories": [],
@@ -4889,7 +5260,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796323486634,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "fullSummaryStatus": "",
       "fullSummaryErrorCode": "",
       "fullSummaryRetryAt": "",
@@ -5323,7 +5694,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 137,
-      "views": 18404,
+      "views": 18444,
       "duration": "17:31",
       "full": false,
       "categories": [],
@@ -5345,7 +5716,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796323486634,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 79,
         "reasons": [
@@ -6205,7 +6576,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1796273286274,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 61,
         "reasons": [
@@ -6599,7 +6970,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 360,
-      "views": 42351,
+      "views": 42403,
       "duration": "1:02:59",
       "full": false,
       "categories": [],
@@ -6623,7 +6994,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796273286274,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 91,
         "reasons": [
@@ -7064,7 +7435,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796221432868,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 82,
         "reasons": [
@@ -8601,8 +8972,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 189,
-      "views": 27245,
+      "likes": 190,
+      "views": 27285,
       "duration": "29:14",
       "full": false,
       "categories": [],
@@ -8623,7 +8994,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796168452943,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 76,
         "reasons": [
@@ -9185,7 +9556,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796168452943,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.829Z",
       "signals": {
         "localScore": 73,
         "reasons": [
@@ -9930,7 +10301,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 108,
-      "views": 16937,
+      "views": 16959,
       "duration": "27:31",
       "full": false,
       "categories": [],
@@ -9950,7 +10321,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796110776846,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 69,
         "reasons": [
@@ -10371,7 +10742,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 435,
-      "views": 47934,
+      "views": 47947,
       "duration": "29:31",
       "full": false,
       "categories": [],
@@ -10391,7 +10762,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796057129650,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 71,
         "reasons": [
@@ -11067,7 +11438,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 1140,
-      "views": 113765,
+      "views": 113816,
       "duration": "26:53",
       "full": false,
       "categories": [],
@@ -11087,7 +11458,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795993410697,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 62,
         "reasons": [
@@ -11471,8 +11842,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 3464,
-      "views": 324616,
+      "likes": 3466,
+      "views": 324863,
       "duration": "26:37",
       "full": false,
       "categories": [],
@@ -11492,7 +11863,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795961045881,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 66,
         "reasons": [
@@ -11972,14 +12343,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 496,
-      "views": 58135,
+      "views": 58167,
       "duration": "12:27",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1795905813550,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 47,
         "reasons": [
@@ -12404,7 +12775,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795874485191,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 73,
         "reasons": [
@@ -13140,7 +13511,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795825719946,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.676Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 65,
         "reasons": [
@@ -13555,7 +13926,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 2056,
-      "views": 196001,
+      "views": 196055,
       "duration": "20:06",
       "full": false,
       "categories": [],
@@ -13575,7 +13946,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795791207323,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.677Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 51,
         "reasons": [
@@ -14051,14 +14422,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 809,
-      "views": 73056,
+      "views": 73069,
       "duration": "19:26",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1795741143495,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.677Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 65,
         "reasons": [
@@ -14491,7 +14862,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795705032757,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.677Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 68,
         "reasons": [
@@ -15490,7 +15861,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795654573356,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.677Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 74,
         "reasons": [
@@ -16354,8 +16725,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 502,
-      "views": 64429,
+      "likes": 503,
+      "views": 64453,
       "duration": "18:01",
       "full": false,
       "categories": [],
@@ -16376,7 +16747,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795620383623,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.677Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 67,
         "reasons": [
@@ -17425,7 +17796,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795569661510,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.677Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 69,
         "reasons": [
@@ -18025,15 +18396,15 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 1030,
-      "views": 104388,
+      "likes": 1031,
+      "views": 104435,
       "duration": "21:23",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1795534904250,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.677Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 62,
         "reasons": [
@@ -19419,7 +19790,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 3967,
-      "views": 371937,
+      "views": 372200,
       "duration": "20:24",
       "full": false,
       "categories": [],
@@ -19442,7 +19813,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1795490155362,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 91,
         "reasons": [
@@ -20869,7 +21240,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 3155,
-      "views": 382405,
+      "views": 382630,
       "duration": "19:56",
       "full": false,
       "categories": [],
@@ -20890,7 +21261,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1795386270649,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 72,
         "reasons": [
@@ -22136,7 +22507,7 @@
       "actualEndTime": "2026-11-21T17:58:15.000Z",
       "youtubeUploadStatus": "processed",
       "likes": 109,
-      "views": 16325,
+      "views": 16329,
       "duration": "56:09",
       "full": false,
       "categories": [],
@@ -22159,7 +22530,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795233247727,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "fullSummaryStatus": "",
       "fullSummaryErrorCode": "",
       "fullSummaryRetryAt": "",
@@ -23070,7 +23441,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795215698504,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 75,
         "reasons": [
@@ -23253,7 +23624,7 @@
       "actualEndTime": "2026-11-20T18:49:36.000Z",
       "youtubeUploadStatus": "processed",
       "likes": 527,
-      "views": 73556,
+      "views": 73594,
       "duration": "18:31",
       "full": false,
       "categories": [],
@@ -23276,7 +23647,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795215698504,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 86,
         "reasons": [
@@ -24809,7 +25180,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795130990180,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 76,
         "reasons": [
@@ -25468,7 +25839,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795097777583,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 76,
         "reasons": [
@@ -26383,7 +26754,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795044029872,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 80,
         "reasons": [
@@ -27266,8 +27637,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 478,
-      "views": 72038,
+      "likes": 479,
+      "views": 72040,
       "duration": "14:08",
       "full": false,
       "categories": [],
@@ -27289,7 +27660,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795044029872,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.830Z",
       "signals": {
         "localScore": 81,
         "reasons": [
@@ -28873,7 +29244,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794959314530,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 85,
         "reasons": [
@@ -28947,7 +29318,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794959314530,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 81,
         "reasons": [
@@ -30894,8 +31265,8 @@
       "actualStartTime": "2026-11-16T13:00:07.000Z",
       "actualEndTime": "2026-11-16T13:21:01.000Z",
       "youtubeUploadStatus": "processed",
-      "likes": 21376,
-      "views": 1418695,
+      "likes": 21379,
+      "views": 1419042,
       "duration": "19:56",
       "full": false,
       "categories": [],
@@ -30918,7 +31289,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794835809663,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 88,
         "reasons": [
@@ -31973,8 +32344,8 @@
       "actualStartTime": "2026-11-15T21:00:07.000Z",
       "actualEndTime": "2026-11-15T21:24:25.000Z",
       "youtubeUploadStatus": "processed",
-      "likes": 1284,
-      "views": 123615,
+      "likes": 1285,
+      "views": 123639,
       "duration": "23:20",
       "full": false,
       "categories": [],
@@ -31996,7 +32367,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794778842179,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 85,
         "reasons": [
@@ -33109,8 +33480,8 @@
       "actualStartTime": "2026-11-14T18:30:09.000Z",
       "actualEndTime": "2026-11-14T18:48:38.000Z",
       "youtubeUploadStatus": "processed",
-      "likes": 34699,
-      "views": 2422283,
+      "likes": 34751,
+      "views": 2424972,
       "duration": "17:32",
       "full": false,
       "categories": [],
@@ -33131,7 +33502,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794691328786,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 81,
         "reasons": [
@@ -36147,7 +36518,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794002420517,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "fullSummaryStatus": "",
       "fullSummaryErrorCode": "",
       "fullSummaryRetryAt": "",
@@ -36595,15 +36966,15 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 14045,
-      "views": 1335589,
+      "likes": 14048,
+      "views": 1336065,
       "duration": "17:32",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794455141519,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 57,
         "reasons": [
@@ -36805,7 +37176,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794455141519,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 70,
         "reasons": [
@@ -37006,7 +37377,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794439666462,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 54,
         "reasons": [
@@ -37274,7 +37645,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794439666462,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 68,
         "reasons": [
@@ -37459,7 +37830,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794439666462,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 74,
         "reasons": [
@@ -37603,7 +37974,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794439666462,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 69,
         "reasons": [
@@ -37954,15 +38325,15 @@
       "actualStartTime": "2026-11-11T17:00:07.000Z",
       "actualEndTime": "2026-11-12T01:58:20.000Z",
       "youtubeUploadStatus": "processed",
-      "likes": 981,
-      "views": 144460,
+      "likes": 982,
+      "views": 144502,
       "duration": "8:58:20",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794002420517,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "fullSummaryStatus": "",
       "fullSummaryErrorCode": "",
       "fullSummaryRetryAt": "",
@@ -38959,7 +39330,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794365004351,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "summaryZh": "探讨在AI全面接管编程任务后，工程师应如何选择具有长期价值的职业问题。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-11T02:43:37.226Z"
@@ -39097,14 +39468,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 233,
-      "views": 25487,
+      "views": 25494,
       "duration": "51:48",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794365004351,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 83,
         "reasons": [
@@ -39163,7 +39534,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794349089683,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "summaryZh": "将子Agent视为分布式系统，探讨如何处理其常见的失败模式与一致性问题。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-11T02:43:37.226Z"
@@ -39362,14 +39733,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 58,
-      "views": 9759,
+      "views": 9760,
       "duration": "22:50",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794349089683,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "summaryZh": "分析团队协作中多个Agent同时向同一代码库提交代码带来的冲突与解决方案。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-11T02:43:37.226Z"
@@ -39559,15 +39930,15 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 617,
-      "views": 53887,
+      "likes": 618,
+      "views": 53942,
       "duration": "34:49",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794349089683,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "summaryZh": "强调Agent的可移植性与组合性，提出标准化的Agent运行时规范。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-11T02:43:37.226Z"
@@ -39758,14 +40129,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 17,
-      "views": 1913,
+      "views": 1915,
       "duration": "23:01",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794349089683,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.678Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 70,
         "reasons": [
@@ -39837,7 +40208,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1794349089683,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 85,
         "reasons": [
@@ -39888,14 +40259,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 10,
-      "views": 2814,
+      "views": 2815,
       "duration": "14:31",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794349089683,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "summaryZh": "解释为何仅阅读SKILL.md无法判断Agent行为，并介绍Agent“引爆室”沙箱测试方案。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-11T02:43:37.226Z"
@@ -39931,7 +40302,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 14,
-      "views": 1323,
+      "views": 1324,
       "duration": "15:41",
       "full": false,
       "categories": [],
@@ -39952,7 +40323,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1794349089683,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 75,
         "reasons": [
@@ -40025,7 +40396,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794349089683,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.831Z",
       "signals": {
         "localScore": 92,
         "reasons": [
@@ -40077,7 +40448,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 16,
-      "views": 1248,
+      "views": 1249,
       "duration": "12:48",
       "full": false,
       "categories": [],
@@ -40101,7 +40472,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794349089683,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "signals": {
         "localScore": 87,
         "reasons": [
@@ -41363,7 +41734,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794285293560,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Harvey的Joey Wang分享了在处理1万个Agent编写的PR后发现，问题不在Agent本身，而在其周围的工程基础设施。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-10T13:24:12.280Z"
@@ -41429,14 +41800,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 33,
-      "views": 8478,
+      "views": 8479,
       "duration": "28:00",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794285293560,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Robinhood构建了混合评审Agent，实现了60%的数据PR无需人工审核，每月节省约132小时工程时间。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-10T13:24:12.280Z"
@@ -41479,7 +41850,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794271111959,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "LinkedIn团队展示了如何通过闭环反馈机制，让Agent自动评估输出、识别失败模式并进行自我修正。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-10T00:38:42.754Z"
@@ -41753,7 +42124,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 19,
-      "views": 21386,
+      "views": 21403,
       "duration": "1:50:34",
       "full": false,
       "categories": [],
@@ -41775,7 +42146,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1794271111959,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "signals": {
         "localScore": 87,
         "reasons": [
@@ -41833,7 +42204,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794271111959,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "针对Agent频繁请求导致GPU过载的问题，作者提出了“准入控制”策略，在请求到达GPU前进行过滤。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-10T00:38:42.754Z"
@@ -42575,7 +42946,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794271111959,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Untangle创始人Ryan Carson展示了如何通过一个“经理Agent”协调20个“执行Agent”进行软件开发，并强调了人类在最终交付前的视频审核环节不可或缺。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-10T00:38:42.754Z"
@@ -42827,14 +43198,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 12,
-      "views": 5703,
+      "views": 5704,
       "duration": "3:32",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "AI Engineer NYC 2026圆满落幕，会议总结了从Agent构建到金融机构AI转型的核心议题，并预告了后续的全球峰会。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-09T13:46:02.974Z"
@@ -42870,7 +43241,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 26,
-      "views": 5199,
+      "views": 5200,
       "duration": "7:12",
       "full": false,
       "categories": [],
@@ -42892,7 +43263,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "signals": {
         "localScore": 78,
         "reasons": [
@@ -42965,7 +43336,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "signals": {
         "localScore": 78,
         "reasons": [
@@ -43016,14 +43387,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 35,
-      "views": 22765,
+      "views": 22766,
       "duration": "15:36",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Daytona的Mislav Ivanda指出，无论使用何种Agent框架，将代码运行在独立的沙盒环境中是保障系统安全的关键共识。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-09T13:46:02.974Z"
@@ -43066,7 +43437,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Cisco的Pratyusha Duvvuri探讨了AI Token成本的复杂性，并展示了一个帮助企业管理Token消耗与财务预测的仪表盘。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-09T13:46:02.974Z"
@@ -43109,7 +43480,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "signals": {
         "localScore": 76,
         "reasons": [
@@ -43166,7 +43537,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Together AI团队通过让模型编写财务公式而非直接预测，成功预测了Costco的利润，强调了‘专家在环’（Human-in-the-loop）的重要性。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-09T13:46:02.974Z"
@@ -43201,15 +43572,15 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 1521,
-      "views": 219910,
+      "likes": 1523,
+      "views": 219963,
       "duration": "22:01",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Warp CEO Zach Lloyd提出将软件开发从本地Prompt转向云端‘软件工厂’，通过基础设施化管理Agent运行与质量评估。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-09T13:46:02.974Z"
@@ -43252,7 +43623,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Delta工具通过将Agent对话、代码变更和团队协作整合在同一线程中，解决了团队协作中Agent工作上下文丢失的问题。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-09T13:46:02.974Z"
@@ -43295,7 +43666,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Jemima Abu指出AI Agent常继承代码库中的无障碍缺陷，并分享了通过定义规则和审计来提升Agent无障碍开发能力的四步法。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-09T13:46:02.974Z"
@@ -43331,14 +43702,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 57,
-      "views": 8296,
+      "views": 8298,
       "duration": "15:21",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Samaya AI研究了AI Agent在预测企业财报方面的表现，发现实时数据对Agent的预测准确性至关重要。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-09T13:46:02.974Z"
@@ -43374,14 +43745,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 121,
-      "views": 21172,
+      "views": 21173,
       "duration": "21:13",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Linear团队分享了如何通过Triage Agent和上下文感知的代码审查，解决AI代码生成速度超过合并速度的瓶颈。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-09T13:46:02.974Z"
@@ -43507,7 +43878,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "Uber团队分享了如何通过准入控制、延迟队列和冲突松弛等机制，优化大规模代码库中的AI自动化提交流程。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-09T13:46:02.974Z"
@@ -43721,7 +44092,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 29,
-      "views": 3525,
+      "views": 3527,
       "duration": "19:42",
       "full": false,
       "categories": [],
@@ -43744,7 +44115,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "signals": {
         "localScore": 85,
         "reasons": [
@@ -43796,7 +44167,7 @@
       "actualEndTime": "2026-11-09T03:51:57.000Z",
       "youtubeUploadStatus": "processed",
       "likes": 41,
-      "views": 8653,
+      "views": 8654,
       "duration": "19:51",
       "full": false,
       "categories": [],
@@ -43821,7 +44192,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1794231948049,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "signals": {
         "localScore": 85,
         "reasons": [
@@ -44469,14 +44840,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 407,
-      "views": 67891,
+      "views": 67894,
       "duration": "20:28",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794171882932,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "signals": {
         "localScore": 74,
         "reasons": [
@@ -44533,7 +44904,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794171882932,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "summaryZh": "探讨 AI 工程师群体规模的快速增长及其对行业的影响。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-08T21:05:06.885Z"
@@ -44591,7 +44962,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794171882932,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.832Z",
       "signals": {
         "localScore": 90,
         "reasons": [
@@ -44734,14 +45105,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 53,
-      "views": 10967,
+      "views": 10968,
       "duration": "18:32",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794171882932,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.833Z",
       "summaryZh": "AlixPartners 分享了 Claude Code 在处理复杂合同分析时出现的错误，并提出了通过结构化数据和业务规则增强准确性的方案。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-08T21:05:06.885Z"
@@ -44897,7 +45268,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 37,
-      "views": 8165,
+      "views": 8166,
       "duration": "16:09",
       "full": false,
       "categories": [],
@@ -44919,7 +45290,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794138634478,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.833Z",
       "signals": {
         "localScore": 83,
         "reasons": [
@@ -44977,7 +45348,7 @@
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1794138634478,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.833Z",
       "signals": {
         "localScore": 68,
         "reasons": [
@@ -45027,7 +45398,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 96,
-      "views": 16747,
+      "views": 16748,
       "duration": "18:56",
       "full": false,
       "categories": [],
@@ -45048,7 +45419,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1794138634478,
-      "availabilityUpdatedAt": "2026-12-08T04:34:41.679Z",
+      "availabilityUpdatedAt": "2026-12-08T05:38:25.833Z",
       "signals": {
         "localScore": 77,
         "reasons": [
@@ -45094,48 +45465,6 @@
       "editorial": null,
       "firstSeen": 1794138634478,
       "summaryZh": "讨论关于推出Pro 50订阅计划的可行性。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-08T11:51:06.839Z"
-    },
-    {
-      "id": "x:2119296267545419987",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@thsottiaux",
-      "avatarUrl": "",
-      "subtitle": "Thibault Sottiaux · Codex & ChatGPT @OpenAI",
-      "title": "",
-      "text": "Saw some confusions, but all Pro plans have no 5-hour limits, and give the following usage compared to Plus. ✅ Pro 100 = 10X ✅ Pro 200 = 20X ✅ Pro 500 = 50X, access to ultrafast",
-      "excerpt": "Saw some confusions, but all Pro plans have no 5-hour limits, and give the following usage compared to Plus. ✅ Pro 100 = 10X ✅ Pro 200 = 20X ✅ Pro 500 = 50X, access to ultrafast",
-      "summary": "澄清了Pro系列计划的权益，强调其无5小时使用限制，并根据等级提供10倍至50倍的使用量。",
-      "url": "https://x.com/thsottiaux/status/2119296267545419987",
-      "canonicalUrl": "https://x.com/thsottiaux/status/2119296267545419987",
-      "ts": 1794114579000,
-      "likes": 2756,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1794138634478,
-      "signals": {
-        "localScore": 50,
-        "reasons": [
-          "community source +5",
-          "fresh +15",
-          "topic fit +8",
-          "visualizable +8"
-        ],
-        "topics": [
-          "science"
-        ]
-      },
-      "summaryZh": "澄清了Pro系列计划的权益，强调其无5小时使用限制，并根据等级提供10倍至50倍的使用量。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-08T11:51:06.839Z"
     }
