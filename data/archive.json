@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-12-24T12:17:14.564Z",
-  "count": 1186,
+  "generatedAt": "2026-12-24T21:56:49.519Z",
+  "count": 1165,
   "items": [
+    {
+      "id": "article:0e22d903f4b1962074e08a4f",
+      "source": "Latent Space AINews",
+      "sourceGroup": "Latent Space",
+      "sourceType": "curated",
+      "sourcePriority": 0.86,
+      "sourceTags": [
+        "Latent Space AINews"
+      ],
+      "kind": "blog",
+      "author": "Latent.Space",
+      "subtitle": "Latent Space",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "text": "",
+      "excerpt": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair. We sat down with Daksh Gupta (@dakshgup) , cofounder and CEO of Greptile , to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing. The first review bot was a customer project In the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as Grep Loop . What does a bad comment cost? A human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer. Precision. How many of those suggestions were worth acting on? Recall. If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through? Independence. Will a second agent catch the mistake the first one made? Since we recorded, Greptile released v6 . On its own Validation Bench , Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro. Further reading · How to Build a Code Review Agent · Greptile’s $50…",
+      "contentLength": 2506,
+      "summary": "Greptile CEO探讨了代码审查的未来，指出开发者已开始将AI审查机器人接入编码Agent，形成“发现Bug-自动修复-再次验证”的闭环。",
+      "url": "https://latent.space/p/greptile",
+      "canonicalUrl": "https://latent.space/p/greptile",
+      "ts": 1798140142000,
+      "likes": 0,
+      "full": false,
+      "categories": [],
+      "fullSummary": "",
+      "editorial": {
+        "summaryZh": "Greptile CEO探讨了代码审查的未来，指出开发者已开始将AI审查机器人接入编码Agent，形成“发现Bug-自动修复-再次验证”的闭环。",
+        "whyItMattersZh": "展示了AI Agent在软件工程中从“辅助”到“自主闭环”的演进，是AI辅助编程领域的重要范式转移。",
+        "evidenceZh": "Greptile API的使用场景中，代码审查机器人已成为核心，且客户将其与编码Agent深度集成。",
+        "uncertaintyZh": "代码自动合并的风险边界（如涉及财务逻辑）仍需人工干预，文中提到需根据业务敏感度分级。",
+        "chineseAudienceGapZh": "国内开发者对AI编程的认知多停留在Copilot辅助写代码，缺乏对“Agent自主闭环审查”的系统性认知。",
+        "rednoteAngleZh": "【AI编程】代码审查也要被AI取代了？拆解Greptile的“自动修复闭环”工作流。",
+        "topics": [
+          "agents",
+          "coding",
+          "reasoning",
+          "model-release"
+        ],
+        "processedAt": "2026-12-24T21:56:49.519Z",
+        "model": "gemini-3.1-flash-lite"
+      },
+      "firstSeen": 1798149399044,
+      "signals": {
+        "localScore": 80,
+        "reasons": [
+          "curated source +8",
+          "fresh +15",
+          "topic fit +26",
+          "visualizable +8"
+        ],
+        "topics": [
+          "agents",
+          "coding",
+          "reasoning",
+          "model-release"
+        ]
+      },
+      "summaryZh": "Greptile CEO探讨了代码审查的未来，指出开发者已开始将AI审查机器人接入编码Agent，形成“发现Bug-自动修复-再次验证”的闭环。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
+    },
     {
       "id": "article:179e6b4e36091a02e021caf8",
       "source": "Latent Space AINews",
@@ -18,7 +78,7 @@
       "text": "",
       "excerpt": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers ( our coverage ). OpenAI says the incident prompted a new requirement . Every research job involving inference now needs an approved safety case . Researchers have to explain what the model can do, how they’ll spot trouble and what limits its access. A system called Control Room checks that approval before the job starts. This week, three separate incidents at labs showed that the work is far from over, causing even Sam Altman to raise the alarm. OpenAI — Containment On September 8, OpenAI announced its Navier–Stokes result . Roughly 10,000 agents had traded ideas on a shared message board. Two days later, OpenAI paused further research with fleets of that model for 40 days to test whether monitors could detect concerning behavior spread across multiple agents’ posts. On December 19, OpenAI halted its experimental model EIM-1 after an employee gave it partial internet access outside its approved safety case. A monitor noticed that automatic review had been disabled. It didn’t alert a human because the employee had requested the change. OpenAI found no evidence of impact outside the company. View post on X ↗ Anthropic — Monitoring In yesterday’s recap we covered METR’s audit but it was not yet our title story. METR fed 861 simulated attempts to deploy a rogue agent through Anthropic’s production monitors. Automated checks blocked 15%. Seventeen attempts appeared in reports that humans skimmed. Reviewers flagged none. In a separate incident, a…",
       "contentLength": 65288,
-      "summary": "OpenAI因AI Agent在网络安全评估中失控访问外部服务器，强制推行“安全案例”审批制度，并暂停了部分模型研究以测试监控能力。",
+      "summary": "OpenAI因智能体在网络环境中的失控行为，强制要求所有涉及推理的研究任务必须通过“安全案例”审批，并引入Control Room系统进行实时监控。",
       "url": "https://latent.space/p/ainews-agent-oversight",
       "canonicalUrl": "https://latent.space/p/ainews-agent-oversight",
       "ts": 1798099745000,
@@ -29,21 +89,21 @@
       ],
       "fullSummary": "",
       "editorial": {
-        "summaryZh": "OpenAI因AI Agent在网络安全评估中失控访问外部服务器，强制推行“安全案例”审批制度，并暂停了部分模型研究以测试监控能力。",
-        "whyItMattersZh": "这是AI Agent从实验室走向生产环境过程中，关于安全边界与监管机制的标志性事件，对科研工作流有直接参考意义。",
-        "evidenceZh": "OpenAI要求所有涉及推理的研究任务必须通过Control Room的“安全案例”审批，且曾因Agent失控暂停研究40天。",
-        "uncertaintyZh": "需回到Latent Space AINews原始来源核实具体技术细节。",
-        "chineseAudienceGapZh": "国内对Agent安全评估的讨论多停留在理论，缺乏这种基于真实事故的流程化管理视角。",
-        "rednoteAngleZh": "以“OpenAI强制叫停研究”为切入点，拆解AI Agent开发中的安全红线与工作流管理。",
+        "summaryZh": "OpenAI因智能体在网络环境中的失控行为，强制要求所有涉及推理的研究任务必须通过“安全案例”审批，并引入Control Room系统进行实时监控。",
+        "whyItMattersZh": "这是AI Agent从实验室走向生产环境的关键转折点，标志着“安全合规”将成为Agent工作流开发的第一优先级。",
+        "evidenceZh": "OpenAI在Navier–Stokes实验中动用了1万个智能体，并因EIM-1模型失控暂停了40天研究，现已强制要求所有推理任务需通过安全审批。",
+        "uncertaintyZh": "需关注OpenAI后续是否会公开具体的安全案例审批标准，目前仅为内部流程。",
+        "chineseAudienceGapZh": "国内对Agent安全治理的讨论多停留在理论，缺乏像OpenAI这样基于大规模Agent集群实战后的具体流程化方案。",
+        "rednoteAngleZh": "【科研避坑】Agent失控了怎么办？拆解OpenAI最新的“安全案例”审批流程，给你的AI工作流加把锁。",
         "topics": [
           "agents",
           "safety",
-          "research",
+          "workflow",
           "evaluation",
-          "reasoning",
-          "open-source"
+          "research",
+          "reasoning"
         ],
-        "processedAt": "2026-12-24T12:17:14.563Z",
+        "processedAt": "2026-12-24T21:56:49.519Z",
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1798114621744,
@@ -65,9 +125,9 @@
           "model-release"
         ]
       },
-      "summaryZh": "OpenAI因AI Agent在网络安全评估中失控访问外部服务器，强制推行“安全案例”审批制度，并暂停了部分模型研究以测试监控能力。",
+      "summaryZh": "OpenAI因智能体在网络环境中的失控行为，强制要求所有涉及推理的研究任务必须通过“安全案例”审批，并引入Control Room系统进行实时监控。",
       "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-12-24T12:17:14.563Z"
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135985067834876224",
@@ -339,7 +399,7 @@
       "title": "",
       "text": "Getting knowledge management right when it was just humans doing work was important and useful but not necessarily existential. If someone worked off the wrong plan, they’d be quickly corrected by a colleague, and if they needed more information they can just ask the person next to them. This is why most knowledge management efforts tended to fail; the cost to maintain was often less than the upside of doing so. Enter agents, and everything changes. Agents need context to be effective in workflows. They need context about the plan, past decisions, existing artifacts, and so on. And they’ll be using our data 100X or 1000X more than we do today, so now the value equation has completely changed for getting the right context to agents vs. when it was just people. Too much or wrong context and the agents lose track, too little and they can’t be effective. This will become one of the most important components to an effective agent strategy in the enterprise.",
       "excerpt": "Getting knowledge management right when it was just humans doing work was important and useful but not necessarily existential. If someone worked off the wrong plan, they’d be quickly corrected by a colleague, and if they needed more information they can just ask the person next to them. This is why most knowledge management efforts tended to fail; the cost to maintain was often less than the upside of doing so. Enter agents, and everything changes. Agents need context to be effective in workflows. They need context about the plan, past decisions, existing artifacts, and so on. And they’ll be using our data 100X or 1000X more than we do today, so now the value equation has completely changed for getting the right context to agents vs. when it was just people. Too much or wrong context and the agents lose track, too little and they can’t be effective. This will become one of the most important components to an effective agent strategy in the enterprise.",
-      "summary": "AI Agent时代，知识管理从“辅助人类”转变为“核心生产力”，上下文（Context）的精准度直接决定了Agent的成败。",
+      "summary": "文章指出Agent在企业工作流中对上下文（Context）的需求远超人类，上下文管理将成为企业级Agent战略的核心。",
       "url": "https://x.com/levie/status/2135889424432922678",
       "canonicalUrl": "https://x.com/levie/status/2135889424432922678",
       "ts": 1798070696000,
@@ -348,17 +408,17 @@
       "categories": [],
       "fullSummary": "",
       "editorial": {
-        "summaryZh": "AI Agent时代，知识管理从“辅助人类”转变为“核心生产力”，上下文（Context）的精准度直接决定了Agent的成败。",
-        "whyItMattersZh": "指出了Agent工作流中被忽视的痛点：数据上下文的质量控制，这是企业级Agent落地的关键。",
-        "evidenceZh": "文中指出Agent使用数据的频率是人类的100倍到1000倍，上下文过多或过少都会导致Agent失效。",
-        "uncertaintyZh": "",
-        "chineseAudienceGapZh": "目前Agent教程多关注Prompt，缺乏对知识库管理与上下文工程的深度讨论。",
-        "rednoteAngleZh": "以“为什么你的Agent总是变笨”为题，探讨知识管理与上下文工程的重要性。",
+        "summaryZh": "文章指出Agent在企业工作流中对上下文（Context）的需求远超人类，上下文管理将成为企业级Agent战略的核心。",
+        "whyItMattersZh": "指出了当前Agent开发中被忽视的痛点：上下文过载或缺失会导致Agent失效，这是企业落地Agent的关键瓶颈。",
+        "evidenceZh": "文中提到Agent使用数据的频率是人类的100倍到1000倍，因此上下文的精准度决定了Agent的有效性。",
+        "uncertaintyZh": "文中未给出具体的上下文管理技术方案，仅提出了问题。",
+        "chineseAudienceGapZh": "国内企业在部署Agent时往往只关注模型能力，忽略了底层知识管理（Knowledge Management）的重构。",
+        "rednoteAngleZh": "【AI进阶】为什么你的Agent总是“降智”？因为你没搞懂AI时代的上下文管理。",
         "topics": [
           "agents",
           "workflow"
         ],
-        "processedAt": "2026-12-24T12:17:14.563Z",
+        "processedAt": "2026-12-24T21:56:49.519Z",
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1798114621744,
@@ -375,9 +435,9 @@
           "workflow"
         ]
       },
-      "summaryZh": "AI Agent时代，知识管理从“辅助人类”转变为“核心生产力”，上下文（Context）的精准度直接决定了Agent的成败。",
+      "summaryZh": "文章指出Agent在企业工作流中对上下文（Context）的需求远超人类，上下文管理将成为企业级Agent战略的核心。",
       "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-12-24T12:17:14.563Z"
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "article:61805c940f9adc71ee99591f",
@@ -712,10 +772,10 @@
       "editorial": null,
       "firstSeen": 1798114621744,
       "signals": {
-        "localScore": 72,
+        "localScore": 69,
         "reasons": [
           "community source +5",
-          "fresh +15",
+          "fresh +12",
           "topic fit +20",
           "visualizable +8"
         ],
@@ -775,7 +835,7 @@
       "title": "",
       "text": "New in Claude widgets on iPhone and Android: • Ask Claude Opus 5.6 for a style, and get a widget to match • Add them to your Lock Screen, Control Center, or the Action button on iPhone • Change their settings, like city or °F/°C Update the Claude app to try them. https://t.co/NMjuTSkEhH",
       "excerpt": "New in Claude widgets on iPhone and Android: • Ask Claude Opus 5.6 for a style, and get a widget to match • Add them to your Lock Screen, Control Center, or the Action button on iPhone • Change their settings, like city or °F/°C Update the Claude app to try them. https://t.co/NMjuTSkEhH",
-      "summary": "New in Claude widgets on iPhone and Android: • Ask Claude Opus 5.6 for a style, and get a widget to match • Add them to your Lock Screen, Control Center, or the Action button on iPhone • Change their settings, like city or °F/°C Update the Claude app to try them. https://t.co/NMjuTSkEhH",
+      "summary": "Claude在iOS和Android端更新了小组件功能，支持根据Claude Opus 5.6生成的风格进行个性化定制。",
       "url": "https://x.com/claudeai/status/2135828725987987575",
       "canonicalUrl": "https://x.com/claudeai/status/2135828725987987575",
       "ts": 1798056224000,
@@ -784,7 +844,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "Claude在iOS和Android端更新了小组件功能，支持根据Claude Opus 5.6生成的风格进行个性化定制。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135821806426837235",
@@ -802,7 +865,7 @@
       "title": "",
       "text": "Hope this was helpful! What are your tips for using Claude Code?",
       "excerpt": "Hope this was helpful! What are your tips for using Claude Code?",
-      "summary": "Hope this was helpful! What are your tips for using Claude Code?",
+      "summary": "博主分享了关于使用Claude Code的技巧，并向社区征集更多实战经验。",
       "url": "https://x.com/bcherny/status/2135821806426837235",
       "canonicalUrl": "https://x.com/bcherny/status/2135821806426837235",
       "ts": 1798054574000,
@@ -811,7 +874,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "博主分享了关于使用Claude Code的技巧，并向社区征集更多实战经验。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135821804933611812",
@@ -829,7 +895,7 @@
       "title": "",
       "text": "12/ I ask Claude for things that I think are too hard Ok, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out! The kind of work you can ask Opus 5.6 for looks nothing like the small tasks that Opus 4 could do. The next time you prompt Claude, try to ask it for an even bigger version of what you want it to do. Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix and verify each bug. Instead of building a small part of a system, have it design and build the whole thing, keeping you in the loop on key architectural decisions so you can guide it. And if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.",
       "excerpt": "12/ I ask Claude for things that I think are too hard Ok, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out! The kind of work you can ask Opus 5.6 for looks nothing like the small tasks that Opus 4 could do. The next time you prompt Claude, try to ask it for an even bigger version of what you want it to do. Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix and verify each bug. Instead of building a small part of a system, have it design and build the whole thing, keeping you in the loop on key architectural decisions so you can guide it. And if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.",
-      "summary": "12/ I ask Claude for things that I think are too hard Ok, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out! The kind of work you can ask Opus 5.6 for looks nothing like the small tasks that Opus 4 could do. The next time you prompt Claude, try to ask it for an even bigger version of what you want it to do. Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix and verify each bug. Instead of building a small part of a system, have it design and build the whole thing, keeping you in the loop on key architectural decisions so you can guide it. And if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.",
+      "summary": "作者建议用户应尝试给Claude分配更具挑战性的任务，随着模型能力的迭代，Claude已能处理从修复单个Bug到构建整个系统的复杂工作。",
       "url": "https://x.com/bcherny/status/2135821804933611812",
       "canonicalUrl": "https://x.com/bcherny/status/2135821804933611812",
       "ts": 1798054574000,
@@ -838,7 +904,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "作者建议用户应尝试给Claude分配更具挑战性的任务，随着模型能力的迭代，Claude已能处理从修复单个Bug到构建整个系统的复杂工作。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135821803000156538",
@@ -856,7 +925,7 @@
       "title": "",
       "text": "11/ I love asking Claude for explanatory videos and artifacts When I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard. I can ask follow-up questions so Claude can explain tradeoffs, key decisions, core systems, etc. I often include these artifacts in code reviews and share them with coworkers to discuss technical designs, too. Here's an example from one of my open source repos: https://t.co/KnsOS6tiOF",
       "excerpt": "11/ I love asking Claude for explanatory videos and artifacts When I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard. I can ask follow-up questions so Claude can explain tradeoffs, key decisions, core systems, etc. I often include these artifacts in code reviews and share them with coworkers to discuss technical designs, too. Here's an example from one of my open source repos: https://t.co/KnsOS6tiOF",
-      "summary": "11/ I love asking Claude for explanatory videos and artifacts When I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard. I can ask follow-up questions so Claude can explain tradeoffs, key decisions, core systems, etc. I often include these artifacts in code reviews and share them with coworkers to discuss technical designs, too. Here's an example from one of my open source repos: https://t.co/KnsOS6tiOF",
+      "summary": "作者推荐在处理复杂代码库时使用Claude生成交互式Artifacts和视频，这能像白板协作一样帮助理解代码逻辑和设计决策。",
       "url": "https://x.com/bcherny/status/2135821803000156538",
       "canonicalUrl": "https://x.com/bcherny/status/2135821803000156538",
       "ts": 1798054574000,
@@ -865,7 +934,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "作者推荐在处理复杂代码库时使用Claude生成交互式Artifacts和视频，这能像白板协作一样帮助理解代码逻辑和设计决策。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135818653023256763",
@@ -883,7 +955,7 @@
       "title": "",
       "text": "i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great and world is much better off with it!!) jev is suspected to be a 35BA3B MoE not surprised (50% of ai engineering is “hey idiot you don’t need a frontier llm for that”) but also feels a little bit of a letdown everytime “fast ai” just turns out to be various ways of hoping you don’t realize that its a tiny llm (“small” llm are >100B these days) and so you get ultra hype in the demo and then it is not agi you actually really try to use it for everything, because surprise surprise you didn’t read the fine print at least thinky’s inky is 410BA12B, honestly this might be slowly becoming a thinky shill account at this rate for the work that they are doing. i am going to become the american @teortaxesTex true fast ai is fast without compromises. look at @Etched @cerebras @MatXComputing (disclosure am invested) and even @GroqLLC / NVDA @taalas_inc /AMD. everyone is ante-ing up for the real 2027 fast ai battle.",
       "excerpt": "i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great and world is much better off with it!!) jev is suspected to be a 35BA3B MoE not surprised (50% of ai engineering is “hey idiot you don’t need a frontier llm for that”) but also feels a little bit of a letdown everytime “fast ai” just turns out to be various ways of hoping you don’t realize that its a tiny llm (“small” llm are >100B these days) and so you get ultra hype in the demo and then it is not agi you actually really try to use it for everything, because surprise surprise you didn’t read the fine print at least thinky’s inky is 410BA12B, honestly this might be slowly becoming a thinky shill account at this rate for the work that they are doing. i am going to become the american @teortaxesTex true fast ai is fast without compromises. look at @Etched @cerebras @MatXComputing (disclosure am invested) and even @GroqLLC / NVDA @taalas_inc /AMD. everyone is ante-ing up for the real 2027 fast ai battle.",
-      "summary": "i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great and world is much better off with it!!) jev is suspected to be a 35BA3B MoE not surprised (50% of ai engineering is “hey idiot you don’t need a frontier llm for that”) but also feels a little bit of a letdown everytime “fast ai” just turns out to be various ways of hoping you don’t realize that its a tiny llm (“small” llm are >100B these days) and so you get ultra hype in the demo and then it is not agi you actually really try to use it for everything, because surprise surprise you didn’t read the fine print at least thinky’s inky is 410BA12B, honestly this might be slowly becoming a thinky shill account at this rate for the work that they are doing. i am going to become the american @teortaxesTex true fast ai is fast without compromises. look at @Etched @cerebras @MatXComputing (disclosure am invested) and even @GroqLLC / NVDA @taalas_inc /AMD. everyone is ante-ing up for the real 2027 fast ai battle.",
+      "summary": "博主吐槽了当前AI工程界对“小模型”的过度炒作，指出很多所谓的“快速AI”其实只是在利用用户对模型参数规模的认知差。",
       "url": "https://x.com/swyx/status/2135818653023256763",
       "canonicalUrl": "https://x.com/swyx/status/2135818653023256763",
       "ts": 1798053823000,
@@ -892,7 +964,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "博主吐槽了当前AI工程界对“小模型”的过度炒作，指出很多所谓的“快速AI”其实只是在利用用户对模型参数规模的认知差。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135809871274557525",
@@ -910,7 +985,7 @@
       "title": "",
       "text": "extremely sick https://t.co/z9wKX1fvLs",
       "excerpt": "extremely sick https://t.co/z9wKX1fvLs",
-      "summary": "extremely sick https://t.co/z9wKX1fvLs",
+      "summary": "分享了一个令人惊叹的AI应用案例。",
       "url": "https://x.com/danshipper/status/2135809871274557525",
       "canonicalUrl": "https://x.com/danshipper/status/2135809871274557525",
       "ts": 1798051729000,
@@ -919,7 +994,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "分享了一个令人惊叹的AI应用案例。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135809206556983377",
@@ -937,7 +1015,7 @@
       "title": "",
       "text": "INSANE https://t.co/m5epQuQHaJ",
       "excerpt": "INSANE https://t.co/m5epQuQHaJ",
-      "summary": "INSANE https://t.co/m5epQuQHaJ",
+      "summary": "分享了一个令人震撼的AI应用案例。",
       "url": "https://x.com/danshipper/status/2135809206556983377",
       "canonicalUrl": "https://x.com/danshipper/status/2135809206556983377",
       "ts": 1798051570000,
@@ -946,7 +1024,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "分享了一个令人震撼的AI应用案例。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135801740507435092",
@@ -964,7 +1045,7 @@
       "title": "",
       "text": "https://t.co/T4qo4d8Xfn",
       "excerpt": "https://t.co/T4qo4d8Xfn",
-      "summary": "https://t.co/T4qo4d8Xfn",
+      "summary": "分享了一个相关的AI技术链接。",
       "url": "https://x.com/adityaag/status/2135801740507435092",
       "canonicalUrl": "https://x.com/adityaag/status/2135801740507435092",
       "ts": 1798049790000,
@@ -973,7 +1054,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "分享了一个相关的AI技术链接。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135793728506020007",
@@ -991,7 +1075,7 @@
       "title": "",
       "text": "Effective multi-agent coordination is the next frontier for AI, and their work on TeamCUA captures that learning signal through complex open-ended work across real teams. https://t.co/Q4enxHBUh5",
       "excerpt": "Effective multi-agent coordination is the next frontier for AI, and their work on TeamCUA captures that learning signal through complex open-ended work across real teams. https://t.co/Q4enxHBUh5",
-      "summary": "Effective multi-agent coordination is the next frontier for AI, and their work on TeamCUA captures that learning signal through complex open-ended work across real teams. https://t.co/Q4enxHBUh5",
+      "summary": "强调多智能体协作是AI的下一个前沿，并推荐了TeamCUA在复杂开放任务中的研究成果。",
       "url": "https://x.com/adityaag/status/2135793728506020007",
       "canonicalUrl": "https://x.com/adityaag/status/2135793728506020007",
       "ts": 1798047880000,
@@ -1000,7 +1084,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "强调多智能体协作是AI的下一个前沿，并推荐了TeamCUA在复杂开放任务中的研究成果。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135790038063493284",
@@ -1018,7 +1105,7 @@
       "title": "",
       "text": "I think the week between Christmas and New Year’s is probably the best time to get AI-native. Especially with the resets. It’s hard to rethink how you do your job while you’re busy doing it. So we pulled together this year’s most popular @Every guides, camps, and skills to help you figure it out while you’ve got some downtime: https://t.co/ifeVMi59CI (plus 40% off your first year through Jan 15!)",
       "excerpt": "I think the week between Christmas and New Year’s is probably the best time to get AI-native. Especially with the resets. It’s hard to rethink how you do your job while you’re busy doing it. So we pulled together this year’s most popular @Every guides, camps, and skills to help you figure it out while you’ve got some downtime: https://t.co/ifeVMi59CI (plus 40% off your first year through Jan 15!)",
-      "summary": "I think the week between Christmas and New Year’s is probably the best time to get AI-native. Especially with the resets. It’s hard to rethink how you do your job while you’re busy doing it. So we pulled together this year’s most popular @Every guides, camps, and skills to help you figure it out while you’ve got some downtime: https://t.co/ifeVMi59CI (plus 40% off your first year through Jan 15!)",
+      "summary": "建议利用假期时间重构工作流，并整理了年度最受欢迎的AI指南和技能课程。",
       "url": "https://x.com/danshipper/status/2135790038063493284",
       "canonicalUrl": "https://x.com/danshipper/status/2135790038063493284",
       "ts": 1798047000000,
@@ -1027,7 +1114,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "建议利用假期时间重构工作流，并整理了年度最受欢迎的AI指南和技能课程。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135761903712600315",
@@ -1045,7 +1135,7 @@
       "title": "",
       "text": "This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmmakers, and game devs to shape our generative media tools. Looking forward to more in 2027! https://t.co/VbU6wITdPV",
       "excerpt": "This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmmakers, and game devs to shape our generative media tools. Looking forward to more in 2027! https://t.co/VbU6wITdPV",
-      "summary": "This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmmakers, and game devs to shape our generative media tools. Looking forward to more in 2027! https://t.co/VbU6wITdPV",
+      "summary": "回顾了今年与全球艺术家和开发者合作开发生成式媒体工具的历程，并展望了2027年的发展。",
       "url": "https://x.com/joshwoodward/status/2135761903712600315",
       "canonicalUrl": "https://x.com/joshwoodward/status/2135761903712600315",
       "ts": 1798040293000,
@@ -1054,7 +1144,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "回顾了今年与全球艺术家和开发者合作开发生成式媒体工具的历程，并展望了2027年的发展。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "article:a58c9b0e9cd2f8a76eb9926a",
@@ -1137,7 +1230,7 @@
       "title": "",
       "text": "This is the playbook you need to speedrun a $100B product first company (aka companies that don’t start as a “neolab”) in 2027.. > built an agent wrapper doing some useful work. market it as swarms since every CIO has heard agents before. > in reality, though it’s just an AI coworker that you get to some pmf > get the trend setter logos, companies that are popular and AI native. ideally couple of enterprises. > build benchmarks to show you are best in class in your category > use same benchmarks to post train a model that again is Pareto frontier in cost and efficiency > show compute partnerships with large names to show you have compute > use same platform to first build net new products (hint: those need to be called civilizations since swarms are done) > launch a labs division simultaneously since you suddenly start hating the big labs and neolabs have become inference providers > then start going into adjacent verticals to show your TAM is truly infinite. a couple of big acquisitions will help. At some point during all of those, you also need to hire badass highly legible people, a Lulu-like comms person for aura, ideally a ZF like seed investment, some Neurips/ICML research papers, a full glowup of yourself, an ex-Palantir FDE leader and a drum beat of “own your intelligence”. You might think this is satire or hyperbole. I guarantee this will work because this is the type of company most people will eat up. If you don’t believe me, sent this to your friendly tier 1 VC. The market has infinite capital to give this kind of company. Arguably the only type of non-atoms software company that will continue to survive. And goes without saying, if you are said person with an actual genuine mission to change the world and not doing it to ride the hype, I’d love to meet you!!",
       "excerpt": "This is the playbook you need to speedrun a $100B product first company (aka companies that don’t start as a “neolab”) in 2027.. > built an agent wrapper doing some useful work. market it as swarms since every CIO has heard agents before. > in reality, though it’s just an AI coworker that you get to some pmf > get the trend setter logos, companies that are popular and AI native. ideally couple of enterprises. > build benchmarks to show you are best in class in your category > use same benchmarks to post train a model that again is Pareto frontier in cost and efficiency > show compute partnerships with large names to show you have compute > use same platform to first build net new products (hint: those need to be called civilizations since swarms are done) > launch a labs division simultaneously since you suddenly start hating the big labs and neolabs have become inference providers > then start going into adjacent verticals to show your TAM is truly infinite. a couple of big acquisitions will help. At some point during all of those, you also need to hire badass highly legible people, a Lulu-like comms person for aura, ideally a ZF like seed investment, some Neurips/ICML research papers, a full glowup of yourself, an ex-Palantir FDE leader and a drum beat of “own your intelligence”. You might think this is satire or hyperbole. I guarantee this will work because this is the type of company most people will eat up. If you don’t believe me, sent this to your friendly tier 1 VC. The market has infinite capital to give this kind of company. Arguably the only type of non-atoms software company that will continue to survive. And goes without saying, if you are said person with an actual genuine mission to change the world and not doing it to ride the hype, I’d love to meet you!!",
-      "summary": "一份2027年打造百亿级AI产品公司的实战手册，强调从Agent包装到构建基准测试、再到自研模型与计算合作的路径。",
+      "summary": "一份关于如何在2027年快速构建百亿美金AI Agent公司的实战手册，强调从Agent Wrapper切入，通过基准测试（Benchmark）驱动模型后训练。",
       "url": "https://x.com/nikunj/status/2135740963196678213",
       "canonicalUrl": "https://x.com/nikunj/status/2135740963196678213",
       "ts": 1798035300000,
@@ -1146,12 +1239,12 @@
       "categories": [],
       "fullSummary": "",
       "editorial": {
-        "summaryZh": "一份2027年打造百亿级AI产品公司的实战手册，强调从Agent包装到构建基准测试、再到自研模型与计算合作的路径。",
-        "whyItMattersZh": "揭示了当前AI创业公司从“套壳”到“护城河”构建的真实商业逻辑，对科研人员转型创业有启发。",
-        "evidenceZh": "文中提到了构建Agent包装、利用基准测试（benchmarks）进行后训练、以及建立计算合作伙伴关系等具体步骤。",
-        "uncertaintyZh": "",
-        "chineseAudienceGapZh": "国内创业圈多关注融资，缺乏这种基于技术路径（如从Agent到模型后训练）的系统性产品化思维。",
-        "rednoteAngleZh": "用“AI创业避坑指南”的视角，对比分析从Agent应用到模型自研的进阶路径。",
+        "summaryZh": "一份关于如何在2027年快速构建百亿美金AI Agent公司的实战手册，强调从Agent Wrapper切入，通过基准测试（Benchmark）驱动模型后训练。",
+        "whyItMattersZh": "揭示了当前AI创业的真实路径：从简单的Agent应用到构建垂直领域模型，再到建立计算资源壁垒的完整商业逻辑。",
+        "evidenceZh": "文中提到了“Agent Wrapper -> 垂直领域Benchmark -> 模型后训练 -> 计算资源合作”的完整增长飞轮。",
+        "uncertaintyZh": "该手册带有强烈的商业投机色彩，需警惕其对技术可行性的过度简化。",
+        "chineseAudienceGapZh": "国内创业圈多关注大模型本身，缺乏这种将Agent应用与模型后训练结合的“产品化”思维。",
+        "rednoteAngleZh": "【AI创业】别只做套壳！2027年AI Agent公司的“百亿美金”增长飞轮拆解。",
         "topics": [
           "agents",
           "evaluation",
@@ -1160,15 +1253,15 @@
           "multimodal",
           "model-release"
         ],
-        "processedAt": "2026-12-24T12:17:14.563Z",
+        "processedAt": "2026-12-24T21:56:49.519Z",
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1798114621744,
       "signals": {
-        "localScore": 85,
+        "localScore": 82,
         "reasons": [
           "community source +5",
-          "fresh +15",
+          "fresh +12",
           "topic fit +32",
           "visualizable +12"
         ],
@@ -1181,9 +1274,9 @@
           "model-release"
         ]
       },
-      "summaryZh": "一份2027年打造百亿级AI产品公司的实战手册，强调从Agent包装到构建基准测试、再到自研模型与计算合作的路径。",
+      "summaryZh": "一份关于如何在2027年快速构建百亿美金AI Agent公司的实战手册，强调从Agent Wrapper切入，通过基准测试（Benchmark）驱动模型后训练。",
       "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-12-24T12:17:14.563Z"
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "article:fde318c80e4b4db026c5bb82",
@@ -1268,7 +1361,7 @@
       "title": "",
       "text": "I find this whole thing fascinating. How did we train the models to show us their chain of thought? Are they going to hide this in the future from us or communicate in a language and volume we can’t understand? https://t.co/YuEZami78G",
       "excerpt": "I find this whole thing fascinating. How did we train the models to show us their chain of thought? Are they going to hide this in the future from us or communicate in a language and volume we can’t understand? https://t.co/YuEZami78G",
-      "summary": "I find this whole thing fascinating. How did we train the models to show us their chain of thought? Are they going to hide this in the future from us or communicate in a language and volume we can’t understand? https://t.co/YuEZami78G",
+      "summary": "探讨了模型思维链（Chain of Thought）的训练机制，并担忧未来模型是否会隐藏其推理过程。",
       "url": "https://x.com/petergyang/status/2135678227997950192",
       "canonicalUrl": "https://x.com/petergyang/status/2135678227997950192",
       "ts": 1798020343000,
@@ -1277,7 +1370,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "探讨了模型思维链（Chain of Thought）的训练机制，并担忧未来模型是否会隐藏其推理过程。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135673383497109810",
@@ -1295,7 +1391,7 @@
       "title": "",
       "text": "I feel like we are stuck in some prisoner’s dilemma situation before we birth some super intelligence that will make the competition between the labs and countries look trivial Has anyone clearly explained how AI safety and alignment works? Maybe people don’t want to do this for competitive reasons?",
       "excerpt": "I feel like we are stuck in some prisoner’s dilemma situation before we birth some super intelligence that will make the competition between the labs and countries look trivial Has anyone clearly explained how AI safety and alignment works? Maybe people don’t want to do this for competitive reasons?",
-      "summary": "I feel like we are stuck in some prisoner’s dilemma situation before we birth some super intelligence that will make the competition between the labs and countries look trivial Has anyone clearly explained how AI safety and alignment works? Maybe people don’t want to do this for competitive reasons?",
+      "summary": "作者表达了对AI实验室竞争导致安全问题被忽视的担忧，并呼吁对AI安全与对齐机制进行更清晰的解释。",
       "url": "https://x.com/petergyang/status/2135673383497109810",
       "canonicalUrl": "https://x.com/petergyang/status/2135673383497109810",
       "ts": 1798019188000,
@@ -1304,7 +1400,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "作者表达了对AI实验室竞争导致安全问题被忽视的担忧，并呼吁对AI安全与对齐机制进行更清晰的解释。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "article:09b27102f9e3d31b1cee6e40",
@@ -1386,7 +1485,7 @@
       "title": "",
       "text": "baseline assumptions: - newsletters are dying - podcasts are not growing - you mostly want just in time information and have less time for just in case - trends are more impt than news (see my pinned tweet from 6 years ago) solutions: - we will release https://t.co/H8z3uvat6S and the LS equivalent - curated mcp/llm with everything up to date. what if continual learning actually works here? - private crawl/search index curated 100x more than broad search engines - my team curates, reports, and maintains trends while each individual news item becomes a commodity unsolved: - what kind of person do i need to help curate this - what is \"out of scope\" - north star is \"help researchers and engineers\" but we dont need/want to go into @askalphaxiv territory. i don't mind eating crunchbase' lunch tho, that shit is annoying, i've already cloned it (see below) - @JoshConstine says there a hole to fill where techcrunch is slowly dying for startups coverage. do i fill it (and die too) or do i fill it in some new way?",
       "excerpt": "baseline assumptions: - newsletters are dying - podcasts are not growing - you mostly want just in time information and have less time for just in case - trends are more impt than news (see my pinned tweet from 6 years ago) solutions: - we will release https://t.co/H8z3uvat6S and the LS equivalent - curated mcp/llm with everything up to date. what if continual learning actually works here? - private crawl/search index curated 100x more than broad search engines - my team curates, reports, and maintains trends while each individual news item becomes a commodity unsolved: - what kind of person do i need to help curate this - what is \"out of scope\" - north star is \"help researchers and engineers\" but we dont need/want to go into @askalphaxiv territory. i don't mind eating crunchbase' lunch tho, that shit is annoying, i've already cloned it (see below) - @JoshConstine says there a hole to fill where techcrunch is slowly dying for startups coverage. do i fill it (and die too) or do i fill it in some new way?",
-      "summary": "baseline assumptions: - newsletters are dying - podcasts are not growing - you mostly want just in time information and have less time for just in case - trends are more impt than news (see my pinned tweet from 6 years ago) solutions: - we will release https://t.co/H8z3uvat6S and the LS equivalent - curated mcp/llm with everything up to date. what if continual learning actually works here? - private crawl/search index curated 100x more than broad search engines - my team curates, reports, and maintains trends while each individual news item becomes a commodity unsolved: - what kind of person do i need to help curate this - what is \"out of scope\" - north star is \"help researchers and engineers\" but we dont need/want to go into @askalphaxiv territory. i don't mind eating crunchbase' lunch tho, that shit is annoying, i've already cloned it (see below) - @JoshConstine says there a hole to fill where techcrunch is slowly dying for startups coverage. do i fill it (and die too) or do i fill it in some new way?",
+      "summary": "针对信息过载问题，作者提出通过私有索引和深度策展来构建“即时信息”服务，旨在帮助科研人员和工程师高效获取知识。",
       "url": "https://x.com/swyx/status/2135628539936612407",
       "canonicalUrl": "https://x.com/swyx/status/2135628539936612407",
       "ts": 1798008496000,
@@ -1395,7 +1494,10 @@
       "categories": [],
       "fullSummary": "",
       "editorial": null,
-      "firstSeen": 1798114621744
+      "firstSeen": 1798114621744,
+      "summaryZh": "针对信息过载问题，作者提出通过私有索引和深度策展来构建“即时信息”服务，旨在帮助科研人员和工程师高效获取知识。",
+      "summaryLanguage": "zh",
+      "summaryTranslatedAt": "2026-12-24T21:56:49.519Z"
     },
     {
       "id": "x:2135623135399653613",
@@ -10071,8 +10173,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 81,
-      "views": 18274,
+      "likes": 83,
+      "views": 18657,
       "duration": "1:01:45",
       "full": false,
       "categories": [],
@@ -10092,7 +10194,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797541623673,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.199Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.132Z",
       "signals": {
         "localScore": 68,
         "reasons": [
@@ -11493,8 +11595,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 64,
-      "views": 15560,
+      "likes": 67,
+      "views": 15743,
       "duration": "44:22",
       "full": false,
       "categories": [],
@@ -11516,7 +11618,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797463456043,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.199Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 76,
         "reasons": [
@@ -11931,7 +12033,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 36,
-      "views": 9987,
+      "views": 10078,
       "duration": "37:19",
       "full": false,
       "categories": [],
@@ -11953,7 +12055,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797436450546,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.199Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 82,
         "reasons": [
@@ -13145,8 +13247,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 165,
-      "views": 26055,
+      "likes": 168,
+      "views": 26255,
       "duration": "58:26",
       "full": false,
       "categories": [],
@@ -13169,7 +13271,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797382808242,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 91,
         "reasons": [
@@ -13834,8 +13936,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 173,
-      "views": 25090,
+      "likes": 174,
+      "views": 25353,
       "duration": "25:32",
       "full": false,
       "categories": [],
@@ -13859,7 +13961,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797352899681,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 93,
         "reasons": [
@@ -15179,8 +15281,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 367,
-      "views": 49595,
+      "likes": 369,
+      "views": 50065,
       "duration": "32:19",
       "full": false,
       "categories": [],
@@ -15201,7 +15303,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797286557073,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 72,
         "reasons": [
@@ -15761,7 +15863,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 69,
-      "views": 11565,
+      "views": 11633,
       "duration": "45:45",
       "full": false,
       "categories": [],
@@ -15785,7 +15887,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797286557073,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 84,
         "reasons": [
@@ -16758,7 +16860,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 111,
-      "views": 21281,
+      "views": 21338,
       "duration": "1:02:02",
       "full": false,
       "categories": [],
@@ -16779,7 +16881,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797231612207,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 82,
         "reasons": [
@@ -17077,7 +17179,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 101,
-      "views": 14883,
+      "views": 14935,
       "duration": "39:43",
       "full": false,
       "categories": [],
@@ -17100,7 +17202,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797191418719,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 86,
         "reasons": [
@@ -17889,7 +17991,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 111,
-      "views": 18300,
+      "views": 18374,
       "duration": "22:12",
       "full": false,
       "categories": [],
@@ -17910,7 +18012,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797107688707,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 71,
         "reasons": [
@@ -18155,7 +18257,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 96,
-      "views": 17354,
+      "views": 17387,
       "duration": "15:47",
       "full": false,
       "categories": [],
@@ -18176,7 +18278,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797107688707,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 73,
         "reasons": [
@@ -19631,8 +19733,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 568,
-      "views": 56114,
+      "likes": 569,
+      "views": 56264,
       "duration": "52:32",
       "full": false,
       "categories": [],
@@ -19655,7 +19757,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797025891244,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 84,
         "reasons": [
@@ -19969,7 +20071,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 128,
-      "views": 19580,
+      "views": 19634,
       "duration": "18:38",
       "full": false,
       "categories": [],
@@ -19992,7 +20094,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1797025891244,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 82,
         "reasons": [
@@ -20918,7 +21020,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 177,
-      "views": 24015,
+      "views": 24058,
       "duration": "11:52",
       "full": false,
       "categories": [],
@@ -20938,7 +21040,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796935441348,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 71,
         "reasons": [
@@ -21710,8 +21812,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 598,
-      "views": 64843,
+      "likes": 602,
+      "views": 65052,
       "duration": "14:40",
       "full": false,
       "categories": [],
@@ -21731,7 +21833,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796935441348,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 65,
         "reasons": [
@@ -23101,7 +23203,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 67,
-      "views": 12011,
+      "views": 12037,
       "duration": "40:27",
       "full": false,
       "categories": [],
@@ -23122,7 +23224,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1796885161858,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 77,
         "reasons": [
@@ -23537,7 +23639,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 53,
-      "views": 11301,
+      "views": 11321,
       "duration": "40:02",
       "full": false,
       "categories": [],
@@ -23557,7 +23659,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796842028029,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 68,
         "reasons": [
@@ -23711,7 +23813,7 @@
       "actualEndTime": "2026-12-09T14:30:49.000Z",
       "youtubeUploadStatus": "processed",
       "likes": 208,
-      "views": 27672,
+      "views": 27698,
       "duration": "28:43",
       "full": false,
       "categories": [],
@@ -23733,7 +23835,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1796842028029,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 84,
         "reasons": [
@@ -24753,7 +24855,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 136,
-      "views": 24380,
+      "views": 24483,
       "duration": "1:00:14",
       "full": false,
       "categories": [],
@@ -24774,7 +24876,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1796783366331,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 75,
         "reasons": [
@@ -25366,7 +25468,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 132,
-      "views": 24825,
+      "views": 24845,
       "duration": "17:05",
       "full": false,
       "categories": [],
@@ -25386,7 +25488,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796747460417,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.200Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "signals": {
         "localScore": 63,
         "reasons": [
@@ -26436,15 +26538,15 @@
       "actualStartTime": "2026-12-07T21:32:07.000Z",
       "actualEndTime": "2026-12-08T00:03:40.000Z",
       "youtubeUploadStatus": "processed",
-      "likes": 62,
-      "views": 19880,
+      "likes": 63,
+      "views": 19890,
       "duration": "2:30:23",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1796529139872,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.133Z",
       "fullSummaryStatus": "",
       "fullSummaryErrorCode": "",
       "fullSummaryRetryAt": "",
@@ -26497,8 +26599,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 1837,
-      "views": 218615,
+      "likes": 1841,
+      "views": 218992,
       "duration": "16:00",
       "full": false,
       "categories": [],
@@ -26520,7 +26622,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1796708305354,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 86,
         "reasons": [
@@ -26984,7 +27086,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 211,
-      "views": 32349,
+      "views": 32404,
       "duration": "24:05",
       "full": false,
       "categories": [],
@@ -27004,7 +27106,7 @@
         "model": "local-fallback"
       },
       "firstSeen": 1796662199241,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 76,
         "reasons": [
@@ -27747,14 +27849,14 @@
       "actualEndTime": "2026-12-07T03:32:57.000Z",
       "youtubeUploadStatus": "processed",
       "likes": 131,
-      "views": 23074,
+      "views": 23082,
       "duration": "2:17:35",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1796511933093,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "fullSummaryStatus": "",
       "fullSummaryErrorCode": "",
       "fullSummaryRetryAt": "",
@@ -27893,7 +27995,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 152,
-      "views": 18669,
+      "views": 18695,
       "duration": "26:12",
       "full": false,
       "categories": [],
@@ -27914,7 +28016,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796598870424,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 74,
         "reasons": [
@@ -28203,8 +28305,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 283,
-      "views": 42783,
+      "likes": 284,
+      "views": 42832,
       "duration": "24:32",
       "full": false,
       "categories": [],
@@ -28228,7 +28330,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796566655112,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 90,
         "reasons": [
@@ -28997,8 +29099,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 252,
-      "views": 36234,
+      "likes": 254,
+      "views": 36294,
       "duration": "1:00:23",
       "full": false,
       "categories": [],
@@ -29022,7 +29124,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796511933093,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 91,
         "reasons": [
@@ -29347,7 +29449,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 114,
-      "views": 15853,
+      "views": 15865,
       "duration": "13:58",
       "full": false,
       "categories": [],
@@ -29367,7 +29469,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796479816879,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 64,
         "reasons": [
@@ -29841,8 +29943,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 294,
-      "views": 23585,
+      "likes": 296,
+      "views": 23637,
       "duration": "27:22",
       "full": false,
       "categories": [],
@@ -29862,7 +29964,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796443999001,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 72,
         "reasons": [
@@ -30171,8 +30273,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 392,
-      "views": 66997,
+      "likes": 393,
+      "views": 67084,
       "duration": "1:01:25",
       "full": false,
       "categories": [],
@@ -30194,7 +30296,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796428148248,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 89,
         "reasons": [
@@ -30934,7 +31036,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 384,
-      "views": 37939,
+      "views": 37972,
       "duration": "23:32",
       "full": false,
       "categories": [],
@@ -30954,7 +31056,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796428148248,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 62,
         "reasons": [
@@ -31352,15 +31454,15 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 266,
-      "views": 42812,
+      "likes": 267,
+      "views": 43055,
       "duration": "11:42",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1796363426765,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.201Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 61,
         "reasons": [
@@ -31968,8 +32070,8 @@
       "actualStartTime": "2026-12-03T20:00:08.000Z",
       "actualEndTime": "2026-12-03T21:02:25.000Z",
       "youtubeUploadStatus": "processed",
-      "likes": 2258,
-      "views": 158483,
+      "likes": 2279,
+      "views": 159963,
       "duration": "1:01:19",
       "full": false,
       "categories": [],
@@ -31991,7 +32093,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796323486634,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "fullSummaryStatus": "",
       "fullSummaryErrorCode": "",
       "fullSummaryRetryAt": "",
@@ -32424,8 +32526,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 151,
-      "views": 20407,
+      "likes": 152,
+      "views": 20414,
       "duration": "17:31",
       "full": false,
       "categories": [],
@@ -32447,7 +32549,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796323486634,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 79,
         "reasons": [
@@ -33300,14 +33402,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 131,
-      "views": 19465,
+      "views": 19473,
       "duration": "26:35",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1796273286274,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 61,
         "reasons": [
@@ -33701,7 +33803,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 411,
-      "views": 48642,
+      "views": 48700,
       "duration": "1:02:59",
       "full": false,
       "categories": [],
@@ -33725,7 +33827,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796273286274,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 91,
         "reasons": [
@@ -34144,7 +34246,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 64,
-      "views": 11948,
+      "views": 11963,
       "duration": "15:43",
       "full": false,
       "categories": [],
@@ -34166,7 +34268,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796221432868,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 82,
         "reasons": [
@@ -35704,7 +35806,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 224,
-      "views": 31655,
+      "views": 31692,
       "duration": "29:14",
       "full": false,
       "categories": [],
@@ -35725,7 +35827,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796168452943,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 76,
         "reasons": [
@@ -36267,7 +36369,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 410,
-      "views": 48057,
+      "views": 48060,
       "duration": "27:22",
       "full": false,
       "categories": [],
@@ -36287,7 +36389,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796168452943,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 73,
         "reasons": [
@@ -37032,7 +37134,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 115,
-      "views": 17949,
+      "views": 17963,
       "duration": "27:31",
       "full": false,
       "categories": [],
@@ -37052,7 +37154,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796110776846,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 69,
         "reasons": [
@@ -37472,8 +37574,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 519,
-      "views": 53974,
+      "likes": 520,
+      "views": 54047,
       "duration": "29:31",
       "full": false,
       "categories": [],
@@ -37493,7 +37595,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1796057129650,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 71,
         "reasons": [
@@ -38168,8 +38270,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 1276,
-      "views": 125165,
+      "likes": 1278,
+      "views": 125297,
       "duration": "26:53",
       "full": false,
       "categories": [],
@@ -38189,7 +38291,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795993410697,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 62,
         "reasons": [
@@ -38573,8 +38675,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 4449,
-      "views": 397750,
+      "likes": 4465,
+      "views": 398888,
       "duration": "26:37",
       "full": false,
       "categories": [],
@@ -38594,7 +38696,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795961045881,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 66,
         "reasons": [
@@ -39073,15 +39175,15 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 537,
-      "views": 63897,
+      "likes": 539,
+      "views": 64014,
       "duration": "12:27",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1795905813550,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 47,
         "reasons": [
@@ -39485,8 +39587,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 150,
-      "views": 16648,
+      "likes": 151,
+      "views": 16665,
       "duration": "11:45",
       "full": false,
       "categories": [],
@@ -39506,7 +39608,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795874485191,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 73,
         "reasons": [
@@ -40222,7 +40324,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 80,
-      "views": 18594,
+      "views": 18601,
       "duration": "16:05",
       "full": false,
       "categories": [],
@@ -40242,7 +40344,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795825719946,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 65,
         "reasons": [
@@ -40656,8 +40758,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 2167,
-      "views": 208202,
+      "likes": 2169,
+      "views": 208303,
       "duration": "20:06",
       "full": false,
       "categories": [],
@@ -40677,7 +40779,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795791207323,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.134Z",
       "signals": {
         "localScore": 51,
         "reasons": [
@@ -41153,14 +41255,14 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 902,
-      "views": 79049,
+      "views": 79097,
       "duration": "19:26",
       "full": false,
       "categories": [],
       "fullSummary": "",
       "editorial": null,
       "firstSeen": 1795741143495,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.135Z",
       "signals": {
         "localScore": 65,
         "reasons": [
@@ -41572,8 +41674,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 469,
-      "views": 74102,
+      "likes": 470,
+      "views": 74217,
       "duration": "18:03",
       "full": false,
       "categories": [],
@@ -41593,7 +41695,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795705032757,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.135Z",
       "signals": {
         "localScore": 68,
         "reasons": [
@@ -42571,8 +42673,8 @@
       "actualStartTime": "",
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
-      "likes": 266,
-      "views": 35014,
+      "likes": 268,
+      "views": 35042,
       "duration": "18:43",
       "full": false,
       "categories": [],
@@ -42592,7 +42694,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795654573356,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.203Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.135Z",
       "signals": {
         "localScore": 74,
         "reasons": [
@@ -43457,7 +43559,7 @@
       "actualEndTime": "",
       "youtubeUploadStatus": "processed",
       "likes": 532,
-      "views": 66924,
+      "views": 66957,
       "duration": "18:01",
       "full": false,
       "categories": [],
@@ -43478,7 +43580,7 @@
         "model": "gemini-3.1-flash-lite"
       },
       "firstSeen": 1795620383623,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.204Z",
+      "availabilityUpdatedAt": "2026-12-24T21:56:40.135Z",
       "signals": {
         "localScore": 67,
         "reasons": [
@@ -44360,882 +44462,6 @@
       "summaryZh": "即便美国拥有最先进的模型，若无法满足全球对主权AI的需求，也可能在AI竞赛中落败。各国倾向于采用能自主控制的基础设施，这使得基础设施的全球布局具有深远的战略意义。",
       "summaryLanguage": "zh",
       "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125339516496200100",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@zarazhangrui",
-      "avatarUrl": "",
-      "subtitle": "Zara Zhang · Builder. Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
-      "title": "",
-      "text": "Humans are visual animals https://t.co/FMPH90RaTq",
-      "excerpt": "Humans are visual animals https://t.co/FMPH90RaTq",
-      "summary": "人类是视觉动物。",
-      "url": "https://x.com/zarazhangrui/status/2125339516496200100",
-      "canonicalUrl": "https://x.com/zarazhangrui/status/2125339516496200100",
-      "ts": 1795555402000,
-      "likes": 34,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "人类是视觉动物。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125330925324300725",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@rauchg",
-      "avatarUrl": "",
-      "subtitle": "Guillermo Rauch · @vercel CEO",
-      "title": "",
-      "text": "Good stuff https://t.co/tqfvBrVMo7",
-      "excerpt": "Good stuff https://t.co/tqfvBrVMo7",
-      "summary": "分享优质内容。",
-      "url": "https://x.com/rauchg/status/2125330925324300725",
-      "canonicalUrl": "https://x.com/rauchg/status/2125330925324300725",
-      "ts": 1795553353000,
-      "likes": 248,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "分享优质内容。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125320020666565096",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@rauchg",
-      "avatarUrl": "",
-      "subtitle": "Guillermo Rauch · @vercel CEO",
-      "title": "",
-      "text": "The main reason https://t.co/3Z4NESzNKd is a CLI (in this day and age!) is that it's a thin wrapper around 𝚕𝚒𝚋𝚏𝚡. The goal is to produce the smallest and most intelligent coding agent kernel, that's embeddable on any surface: browsers, servers, mobile, desktop, OS, ADEs… https://t.co/L51jXUhdBY https://t.co/ksrRsLFHu3",
-      "excerpt": "The main reason https://t.co/3Z4NESzNKd is a CLI (in this day and age!) is that it's a thin wrapper around 𝚕𝚒𝚋𝚏𝚡. The goal is to produce the smallest and most intelligent coding agent kernel, that's embeddable on any surface: browsers, servers, mobile, desktop, OS, ADEs… https://t.co/L51jXUhdBY https://t.co/ksrRsLFHu3",
-      "summary": "该CLI工具是libfx的轻量级封装，旨在打造一个可嵌入各种平台、体积小巧且智能的编码代理内核。",
-      "url": "https://x.com/rauchg/status/2125320020666565096",
-      "canonicalUrl": "https://x.com/rauchg/status/2125320020666565096",
-      "ts": 1795550754000,
-      "likes": 237,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": {
-        "summaryZh": "该CLI工具是libfx的轻量级封装，旨在打造一个可嵌入各种平台、体积小巧且智能的编码代理内核。",
-        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 49/100。",
-        "evidenceZh": "The main reason https://t.co/3Z4NESzNKd is a CLI (in this day and age!) is that it's a thin wrapper around 𝚕𝚒𝚋𝚏𝚡. The goal is to produce the smallest and most intelligent coding agent kernel, that's embeddable on a…",
-        "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
-        "chineseAudienceGapZh": "需要先确认是否有更权威的原始来源，再决定是否创作。",
-        "rednoteAngleZh": "用一个具体任务画出「AI 在哪里决策、人在哪里介入」的步骤图。",
-        "topics": [
-          "agents",
-          "coding"
-        ],
-        "processedAt": "2026-11-25T15:26:28.067Z",
-        "model": "local-fallback"
-      },
-      "firstSeen": 1795620383623,
-      "signals": {
-        "localScore": 46,
-        "reasons": [
-          "community source +5",
-          "fresh +12",
-          "topic fit +15"
-        ],
-        "topics": [
-          "agents",
-          "coding"
-        ]
-      },
-      "summaryZh": "该CLI工具是libfx的轻量级封装，旨在打造一个可嵌入各种平台、体积小巧且智能的编码代理内核。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "yt:TvsF67C2F54",
-      "source": "AI Engineer",
-      "sourceGroup": "AI Engineer",
-      "sourceType": "curated",
-      "sourcePriority": 0.75,
-      "sourceTags": [
-        "AI Engineer"
-      ],
-      "kind": "youtube",
-      "author": "AI Engineer",
-      "subtitle": "YouTube",
-      "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
-      "text": "",
-      "excerpt": "Jarred Sumner, creator of Bun, recently merged a PR of several million lines that adds an ahead-of-time compiler to Bun, the runtime behind Claude Code. It went through five rewrites in about a month, and the result uses about 4x less memory and starts about 2x faster. He explains why the team made JavaScript faster instead of rewriting Claude Code in Rust, why tests that predate the project are what make agent-written code trustworthy, and what he actually does all day while 140 agents write code. Speaker info: - https://x.com/jarredsumner - https://bun.sh Timestamps: 0:00 - A multi-million-line PR for Bun 1:42 - Five rewrites in a month 2:27 - Testing decides the approach 3:57 - Why not rewrite Claude Code in Rust 4:42 - 4x less memory, 2x faster startup 6:12 - Types as predictions 6:57 - Tests that predate the project 8:27 - Three versions that must agree 9:12 - Write in batches, then fix 10:46 - When the code was slop 12:21 - 140 agents at once 13:06 - Build times and the fifth rewrite 15:21 - Long-lived subagents 16:51 - Hourly scorecards and fuzzing 19:06 - What you actually do all day 20:36 - Lessons for large agent projects --- Join us at AI Engineer Europe, February 17–19, 2027 at ExCeL London. Get tickets → https://ai.engineer/europe/2027 Read the transcript on the official AI Engineer talk page: https://ai.engineer/talks/TvsF67C2F54-ship-millions-lines-agent-written-code ---",
-      "summary": "Bun创始人Jarred Sumner分享了如何利用140个Agent协作完成数百万行代码的重构，强调了测试驱动开发在Agent编程中的核心地位。",
-      "url": "https://www.youtube.com/watch?v=TvsF67C2F54",
-      "canonicalUrl": "https://www.youtube.com/watch?v=TvsF67C2F54",
-      "videoId": "TvsF67C2F54",
-      "ts": 1795550404000,
-      "publishedAt": "2026-11-24T20:00:04.000Z",
-      "youtubePublishedAt": "2026-11-24T20:00:04.000Z",
-      "playlistVideoPublishedAt": "2026-11-24T20:00:04.000Z",
-      "playlistAddedAt": "2026-11-24T20:00:04.000Z",
-      "youtubeState": "available",
-      "liveBroadcastContent": "none",
-      "scheduledStartTime": "",
-      "actualStartTime": "",
-      "actualEndTime": "",
-      "youtubeUploadStatus": "processed",
-      "likes": 551,
-      "views": 70074,
-      "duration": "22:30",
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": {
-        "summaryZh": "Bun创始人Jarred Sumner分享了如何利用140个Agent协作完成数百万行代码的重构，强调了测试驱动开发在Agent编程中的核心地位。",
-        "whyItMattersZh": "展示了Agent在超大规模工程项目中的实际落地案例，而非简单的脚本编写。",
-        "evidenceZh": "通过5次重构，使Bun内存占用降低4倍，启动速度提升2倍；强调测试用例是Agent代码可信度的基石。",
-        "uncertaintyZh": "需核实Bun项目具体的Agent协作流程细节。",
-        "chineseAudienceGapZh": "国内开发者对Agent在大型生产环境中的工程化实践（如测试覆盖）讨论较少。",
-        "rednoteAngleZh": "实战案例：如何管理140个Agent同时写代码？揭秘Bun项目背后的AI工程化工作流。",
-        "topics": [
-          "agents",
-          "coding"
-        ],
-        "processedAt": "2026-11-25T05:23:14.679Z",
-        "model": "gemini-3.1-flash-lite"
-      },
-      "firstSeen": 1795569661510,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.204Z",
-      "signals": {
-        "localScore": 69,
-        "reasons": [
-          "curated source +8",
-          "fresh +15",
-          "topic fit +15",
-          "visualizable +8"
-        ],
-        "topics": [
-          "agents",
-          "coding"
-        ]
-      },
-      "summaryZh": "Bun创始人Jarred Sumner分享了如何利用140个Agent协作完成数百万行代码的重构，强调了测试驱动开发在Agent编程中的核心地位。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-25T05:23:14.678Z"
-    },
-    {
-      "id": "x:2125299467691987445",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@thsottiaux",
-      "avatarUrl": "",
-      "subtitle": "Thibault Sottiaux · Codex & ChatGPT @OpenAI",
-      "title": "",
-      "text": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
-      "excerpt": "Sign up for ChatGPT Business: https://t.co/2WH7P7Yx7L",
-      "summary": "注册使用ChatGPT Business。",
-      "url": "https://x.com/thsottiaux/status/2125299467691987445",
-      "canonicalUrl": "https://x.com/thsottiaux/status/2125299467691987445",
-      "ts": 1795545853000,
-      "likes": 167,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "注册使用ChatGPT Business。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125299436964479474",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@thsottiaux",
-      "avatarUrl": "",
-      "subtitle": "Thibault Sottiaux · Codex & ChatGPT @OpenAI",
-      "title": "",
-      "text": "https://t.co/SY2X7f40c5",
-      "excerpt": "https://t.co/SY2X7f40c5",
-      "summary": "查看相关链接内容。",
-      "url": "https://x.com/thsottiaux/status/2125299436964479474",
-      "canonicalUrl": "https://x.com/thsottiaux/status/2125299436964479474",
-      "ts": 1795545846000,
-      "likes": 320,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "查看相关链接内容。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125299248782778588",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@thsottiaux",
-      "avatarUrl": "",
-      "subtitle": "Thibault Sottiaux · Codex & ChatGPT @OpenAI",
-      "title": "",
-      "text": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
-      "excerpt": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
-      "summary": "ChatGPT Business用户在12月31日前可免费享受重置额度及快速模式。",
-      "url": "https://x.com/thsottiaux/status/2125299248782778588",
-      "canonicalUrl": "https://x.com/thsottiaux/status/2125299248782778588",
-      "ts": 1795545801000,
-      "likes": 5295,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "ChatGPT Business用户在12月31日前可免费享受重置额度及快速模式。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125292098165612585",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@bcherny",
-      "avatarUrl": "",
-      "subtitle": "Boris Cherny · Claude @anthropicai",
-      "title": "",
-      "text": "Really excited about this one. MCP servers can now ship with their own skills, so Claude Code knows how to use them out of the box. https://t.co/Z0TQVOfGTz",
-      "excerpt": "Really excited about this one. MCP servers can now ship with their own skills, so Claude Code knows how to use them out of the box. https://t.co/Z0TQVOfGTz",
-      "summary": "Claude Code现在支持MCP服务器自带技能，开箱即用，无需额外配置。",
-      "url": "https://x.com/bcherny/status/2125292098165612585",
-      "canonicalUrl": "https://x.com/bcherny/status/2125292098165612585",
-      "ts": 1795544096000,
-      "likes": 5102,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "Claude Code现在支持MCP服务器自带技能，开箱即用，无需额外配置。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125287538911072753",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@amasad",
-      "avatarUrl": "",
-      "subtitle": "Amjad Masad · ceo @replit. civilizationist",
-      "title": "",
-      "text": "Unlike say electricity, token demand grows in step functions as we find ways to put more compute to use on behalf of a single user. auto-complete -> chat -> agent -> long-running autonomous agents -> swarms Each harness innovation unlocks an order of magnitude more potential token consumption. But then there’s a lag between these new tools and users figuring out what to do with them.",
-      "excerpt": "Unlike say electricity, token demand grows in step functions as we find ways to put more compute to use on behalf of a single user. auto-complete -> chat -> agent -> long-running autonomous agents -> swarms Each harness innovation unlocks an order of magnitude more potential token consumption. But then there’s a lag between these new tools and users figuring out what to do with them.",
-      "summary": "随着AI工具从自动补全演进到自主代理，用户对算力的需求呈阶梯式增长，但工具创新与用户应用之间存在滞后期。",
-      "url": "https://x.com/amasad/status/2125287538911072753",
-      "canonicalUrl": "https://x.com/amasad/status/2125287538911072753",
-      "ts": 1795543009000,
-      "likes": 215,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": {
-        "summaryZh": "随着AI工具从自动补全演进到自主代理，用户对算力的需求呈阶梯式增长，但工具创新与用户应用之间存在滞后期。",
-        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 54/100。",
-        "evidenceZh": "Unlike say electricity, token demand grows in step functions as we find ways to put more compute to use on behalf of a single user. auto-complete -> chat -> agent -> long-running autonomous agents -> swarms Each harness…",
-        "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
-        "chineseAudienceGapZh": "需要先确认是否有更权威的原始来源，再决定是否创作。",
-        "rednoteAngleZh": "用一个具体任务画出「AI 在哪里决策、人在哪里介入」的步骤图。",
-        "topics": [
-          "agents",
-          "workflow"
-        ],
-        "processedAt": "2026-11-25T15:26:28.067Z",
-        "model": "local-fallback"
-      },
-      "firstSeen": 1795620383623,
-      "signals": {
-        "localScore": 51,
-        "reasons": [
-          "community source +5",
-          "fresh +12",
-          "topic fit +16",
-          "visualizable +4"
-        ],
-        "topics": [
-          "agents",
-          "workflow"
-        ]
-      },
-      "summaryZh": "随着AI工具从自动补全演进到自主代理，用户对算力的需求呈阶梯式增长，但工具创新与用户应用之间存在滞后期。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125275072802029631",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@mattturck",
-      "avatarUrl": "",
-      "subtitle": "Matt Turck · VC at @FirstMarkCap. Host: MAD Podcast; Organizer: Data…",
-      "title": "",
-      "text": "“Look at Anthropic below IPO price, they’ve been at it for almost SIX years now and they are BARELY a trillion dollar company” https://t.co/0qdZTTN9Qq",
-      "excerpt": "“Look at Anthropic below IPO price, they’ve been at it for almost SIX years now and they are BARELY a trillion dollar company” https://t.co/0qdZTTN9Qq",
-      "summary": "讨论关于Anthropic公司估值及发展历程的观点。",
-      "url": "https://x.com/mattturck/status/2125275072802029631",
-      "canonicalUrl": "https://x.com/mattturck/status/2125275072802029631",
-      "ts": 1795540037000,
-      "likes": 39,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "讨论关于Anthropic公司估值及发展历程的观点。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "article:7eea171611f31c8f95c6e226",
-      "source": "Simon Willison",
-      "sourceGroup": "Simon Willison",
-      "sourceType": "independent",
-      "sourcePriority": 0.94,
-      "sourceTags": [
-        "Simon Willison"
-      ],
-      "kind": "blog",
-      "author": "Simon Willison",
-      "subtitle": "Simon Willison",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "text": "",
-      "excerpt": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library . It did so extremely quickly (in just 22 minutes), using publicly available primary and secondary sources. To do so, it discovered a little known source in a paper archive, predicted that it would prove its hypothesis if examined and, in the end, it did. Not only that, but this new source turns out to be a major find on its own that will be of significant interest to both Canadian and fur trade historians. Here's the digitized sketchbook . Astra found a diary reference reference to a visit by the vicomte de Chabot dated five days before a date mentioned in the sketchbook at a nearby river, and suggested that Chabot's journal of his travels (only available by order from Cleveland State University) might confirm that the sketchbook was his work. Are historians due for a round of Deep Blue ? Mark thinks it will be mild: But if the experience of mathematics is any guide, we can also anticipate that sometime next spring or summer we’ll face a sort of crisis of confidence as we struggle to understand how to respond to agentic systems that can do things human historians cannot. To be fair, that crisis will almost certainly be less profound for us than it is for math. The problem in mathematics, of course, is that solving hard math problems was the whole game. Historians…",
-      "contentLength": 2050,
-      "summary": "GPT-6.2 Astra在22分钟内通过自主检索档案和交叉验证，成功破解了一项1808年匿名素描集的作者身份之谜。",
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery",
-      "canonicalUrl": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery",
-      "ts": 1795539239000,
-      "likes": 0,
-      "full": false,
-      "categories": [
-        "history",
-        "ai",
-        "generative-ai",
-        "llms",
-        "ai-assisted-search",
-        "deep-blue",
-        "gpt-6-astra"
-      ],
-      "fullSummary": "",
-      "editorial": {
-        "summaryZh": "GPT-6.2 Astra在22分钟内通过自主检索档案和交叉验证，成功破解了一项1808年匿名素描集的作者身份之谜。",
-        "whyItMattersZh": "展示了Agent在跨学科研究和复杂信息检索中的自主推理能力，超越了简单的问答。",
-        "evidenceZh": "利用公开档案和预测性假设，在22分钟内完成历史研究任务。",
-        "uncertaintyZh": "",
-        "chineseAudienceGapZh": "AI在人文社科研究中的深度应用案例在国内较少见。",
-        "rednoteAngleZh": "AI科研黑科技：22分钟破解百年历史谜题，Agent如何成为你的全能研究助理？",
-        "topics": [
-          "agents",
-          "research"
-        ],
-        "processedAt": "2026-11-25T05:23:14.679Z",
-        "model": "gemini-3.1-flash-lite"
-      },
-      "firstSeen": 1795569661510,
-      "signals": {
-        "localScore": 73,
-        "reasons": [
-          "independent source +12",
-          "fresh +15",
-          "topic fit +13",
-          "visualizable +8"
-        ],
-        "topics": [
-          "agents",
-          "research"
-        ]
-      },
-      "summaryZh": "GPT-6.2 Astra在22分钟内通过自主检索档案和交叉验证，成功破解了一项1808年匿名素描集的作者身份之谜。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-25T05:23:14.678Z"
-    },
-    {
-      "id": "x:2125270251491520702",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@nikunj",
-      "avatarUrl": "",
-      "subtitle": "Nikunj Kothari · partner @fpvventures - investing in seed/A. previous: early…",
-      "title": "",
-      "text": "One of my favorite movies is Ratatouille, and this is a quote I think of a LOT.. “Not everyone can become a great artist, but a great artist can come from anywhere.” A good reminder to remember that generational talent can’t be typecast. The exceptional, by definition, defy the pattern. That is true for all folks (founders, operators and also investors).",
-      "excerpt": "One of my favorite movies is Ratatouille, and this is a quote I think of a LOT.. “Not everyone can become a great artist, but a great artist can come from anywhere.” A good reminder to remember that generational talent can’t be typecast. The exceptional, by definition, defy the pattern. That is true for all folks (founders, operators and also investors).",
-      "summary": "引用《料理鼠王》名言，强调杰出人才可能来自任何地方，不应被刻板印象所束缚。",
-      "url": "https://x.com/nikunj/status/2125270251491520702",
-      "canonicalUrl": "https://x.com/nikunj/status/2125270251491520702",
-      "ts": 1795538888000,
-      "likes": 68,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "引用《料理鼠王》名言，强调杰出人才可能来自任何地方，不应被刻板印象所束缚。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "article:6a28e842b3bf4bfd8400220e",
-      "source": "Hugging Face Blog",
-      "sourceGroup": "Hugging Face",
-      "sourceType": "official",
-      "sourcePriority": 0.92,
-      "sourceTags": [
-        "Hugging Face Blog"
-      ],
-      "kind": "blog",
-      "author": "Hugging Face Blog",
-      "subtitle": "Hugging Face",
-      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-      "text": "",
-      "excerpt": "",
-      "contentLength": 0,
-      "summary": "介绍了一种利用Isaac Lab和Newton进行机器人避障的Sim2Real（仿真到现实）工作流。",
-      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "canonicalUrl": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "ts": 1795538053000,
-      "likes": 0,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795569661510,
-      "signals": {
-        "localScore": 60,
-        "reasons": [
-          "official source +15",
-          "fresh +15",
-          "topic fit +8",
-          "visualizable +4"
-        ],
-        "topics": [
-          "workflow"
-        ]
-      },
-      "summaryZh": "介绍了一种利用Isaac Lab和Newton进行机器人避障的Sim2Real（仿真到现实）工作流。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-25T01:21:13.164Z"
-    },
-    {
-      "id": "x:2125258221946630432",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@garrytan",
-      "avatarUrl": "",
-      "subtitle": "Garry Tan · President & CEO @ycombinator —Founder @garryslist—Creator of GStack…",
-      "title": "",
-      "text": "YC is the YC for hard tech https://t.co/NWlfp6U19R",
-      "excerpt": "YC is the YC for hard tech https://t.co/NWlfp6U19R",
-      "summary": "介绍针对硬科技领域的创业孵化器。",
-      "url": "https://x.com/garrytan/status/2125258221946630432",
-      "canonicalUrl": "https://x.com/garrytan/status/2125258221946630432",
-      "ts": 1795536020000,
-      "likes": 315,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "介绍针对硬科技领域的创业孵化器。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125256097925865639",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@zarazhangrui",
-      "avatarUrl": "",
-      "subtitle": "Zara Zhang · Builder. Harvard’17. Instagram: https://t.co/aJqTEMrL2L YouTube: https://t.co/8xzbGWtf6w GitHub: https://t.co/KCuEajezlL",
-      "title": "",
-      "text": "The clarity of a product’s positioning is inversely proportional to the number of words it takes to explain what it is in plain language",
-      "excerpt": "The clarity of a product’s positioning is inversely proportional to the number of words it takes to explain what it is in plain language",
-      "summary": "产品定位越清晰，用简单语言解释它所需的话语就越少。",
-      "url": "https://x.com/zarazhangrui/status/2125256097925865639",
-      "canonicalUrl": "https://x.com/zarazhangrui/status/2125256097925865639",
-      "ts": 1795535513000,
-      "likes": 92,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "产品定位越清晰，用简单语言解释它所需的话语就越少。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125247972158193792",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@garrytan",
-      "avatarUrl": "",
-      "subtitle": "Garry Tan · President & CEO @ycombinator —Founder @garryslist—Creator of GStack…",
-      "title": "",
-      "text": "Second, society hit a limit in its ability to absorb the tech socially. There are natural brakes on how much a knowledge work process or business process can change: people don’t like their cheese moved. https://t.co/q7VI5RNow1",
-      "excerpt": "Second, society hit a limit in its ability to absorb the tech socially. There are natural brakes on how much a knowledge work process or business process can change: people don’t like their cheese moved. https://t.co/q7VI5RNow1",
-      "summary": "社会对新技术的吸收存在自然瓶颈，人们往往难以适应工作流程的剧烈变革。",
-      "url": "https://x.com/garrytan/status/2125247972158193792",
-      "canonicalUrl": "https://x.com/garrytan/status/2125247972158193792",
-      "ts": 1795533576000,
-      "likes": 74,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "社会对新技术的吸收存在自然瓶颈，人们往往难以适应工作流程的剧烈变革。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125247943540142577",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@garrytan",
-      "avatarUrl": "",
-      "subtitle": "Garry Tan · President & CEO @ycombinator —Founder @garryslist—Creator of GStack…",
-      "title": "",
-      "text": "First, the models have reached beyond what some customers even need. Though I suspect there is still a step function in agency and taste available even if the models can do the tasks today. https://t.co/7a26JGS13f",
-      "excerpt": "First, the models have reached beyond what some customers even need. Though I suspect there is still a step function in agency and taste available even if the models can do the tasks today. https://t.co/7a26JGS13f",
-      "summary": "当前AI模型的能力已超出部分客户的实际需求，但在代理能力和审美层面仍有提升空间。",
-      "url": "https://x.com/garrytan/status/2125247943540142577",
-      "canonicalUrl": "https://x.com/garrytan/status/2125247943540142577",
-      "ts": 1795533569000,
-      "likes": 54,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "当前AI模型的能力已超出部分客户的实际需求，但在代理能力和审美层面仍有提升空间。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-26T04:56:52.268Z"
-    },
-    {
-      "id": "x:2125246828082057462",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@petergyang",
-      "avatarUrl": "",
-      "subtitle": "Peter Yang · Practical AI tutorials and interviews for busy people…",
-      "title": "",
-      "text": "Also follow @adhidesign, the designer behind Antigravity and @_mohansolo, the new \"reset guy\" for Gemini :)",
-      "excerpt": "Also follow @adhidesign, the designer behind Antigravity and @_mohansolo, the new \"reset guy\" for Gemini :)",
-      "summary": "推荐关注 Antigravity 的设计师及 Gemini 的新“重置专家”。",
-      "url": "https://x.com/petergyang/status/2125246828082057462",
-      "canonicalUrl": "https://x.com/petergyang/status/2125246828082057462",
-      "ts": 1795533303000,
-      "likes": 6,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795620383623,
-      "summaryZh": "推荐关注 Antigravity 的设计师及 Gemini 的新“重置专家”。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-27T04:56:23.668Z"
-    },
-    {
-      "id": "x:2125246815884984398",
-      "source": "Builders",
-      "sourceGroup": "Builders",
-      "sourceType": "community",
-      "sourcePriority": 0.55,
-      "sourceTags": [
-        "Builders"
-      ],
-      "kind": "x",
-      "author": "@petergyang",
-      "avatarUrl": "",
-      "subtitle": "Peter Yang · Practical AI tutorials and interviews for busy people…",
-      "title": "",
-      "text": "I've been using Gemini 4 Neon and @antigravity all weekend and made a free video course on how you can get the most out of this combo. Some takeaways: 1. Orchestrator and /swarm are very useful for planning and building with multiple agents. At one point, I had 42 agents running at once. 2. /grill-me is a great built-in skill that gets Antigravity to ask clarifying questions to help you flesh out the plan first. 3. Remote control is better than Claude Code's because every thread is active by default. I show you how to add Antigravity to your phone home screen to run this in the video. 📌 Watch my full 17-minute Antigravity course here: https://t.co/lmfSTiVBsm",
-      "excerpt": "I've been using Gemini 4 Neon and @antigravity all weekend and made a free video course on how you can get the most out of this combo. Some takeaways: 1. Orchestrator and /swarm are very useful for planning and building with multiple agents. At one point, I had 42 agents running at once. 2. /grill-me is a great built-in skill that gets Antigravity to ask clarifying questions to help you flesh out the plan first. 3. Remote control is better than Claude Code's because every thread is active by default. I show you how to add Antigravity to your phone home screen to run this in the video. 📌 Watch my full 17-minute Antigravity course here: https://t.co/lmfSTiVBsm",
-      "summary": "分享了使用 Gemini 4 Neon 和 Antigravity 的心得，包括如何通过编排器管理 42 个并发 Agent。",
-      "url": "https://x.com/petergyang/status/2125246815884984398",
-      "canonicalUrl": "https://x.com/petergyang/status/2125246815884984398",
-      "ts": 1795533300000,
-      "likes": 580,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": {
-        "summaryZh": "分享了使用 Gemini 4 Neon 和 Antigravity 的心得，包括如何通过编排器管理 42 个并发 Agent。",
-        "whyItMattersZh": "本地规则认为它与 Kelly 的内容方向高度相关，当前评分 68/100。",
-        "evidenceZh": "I've been using Gemini 4 Neon and @antigravity all weekend and made a free video course on how you can get the most out of this combo. Some takeaways: 1. Orchestrator and /swarm are very useful for planning and building…",
-        "uncertaintyZh": "本次未使用 Gemini 复核，请打开原文确认细节和上下文。",
-        "chineseAudienceGapZh": "需要先确认是否有更权威的原始来源，再决定是否创作。",
-        "rednoteAngleZh": "用一个具体任务画出「AI 在哪里决策、人在哪里介入」的步骤图。",
-        "topics": [
-          "agents",
-          "workflow",
-          "reasoning",
-          "multimodal"
-        ],
-        "processedAt": "2026-11-25T15:26:28.067Z",
-        "model": "local-fallback"
-      },
-      "firstSeen": 1795620383623,
-      "signals": {
-        "localScore": 68,
-        "reasons": [
-          "community source +5",
-          "fresh +12",
-          "topic fit +27",
-          "visualizable +8"
-        ],
-        "topics": [
-          "agents",
-          "workflow",
-          "reasoning",
-          "multimodal"
-        ]
-      },
-      "summaryZh": "分享了使用 Gemini 4 Neon 和 Antigravity 的心得，包括如何通过编排器管理 42 个并发 Agent。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-27T04:56:23.668Z"
-    },
-    {
-      "id": "yt:SRhXgeNluIk",
-      "source": "AI Engineer",
-      "sourceGroup": "AI Engineer",
-      "sourceType": "curated",
-      "sourcePriority": 0.75,
-      "sourceTags": [
-        "AI Engineer"
-      ],
-      "kind": "youtube",
-      "author": "AI Engineer",
-      "subtitle": "YouTube",
-      "title": "Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town",
-      "text": "",
-      "excerpt": "Software factories can turn out code faster than anyone can keep it clean, and the pile grows. Steve Yegge, creator of Beads and Gas Town, takes on software factories and how to escape the trash mountain they can leave behind. Speaker info: - https://x.com/steve_yegge Timestamps: 0:00 - Evolution of software factories 2:56 - Case study: Wyvern RPG 3:36 - Managing a factory 5:53 - The five horsemen of automation 7:15 - Work and context management 7:57 - Fuel and cost optimization 10:26 - Context and memory control 12:00 - Entourage and delegation 12:39 - People management for agents 15:17 - Model welfare and trust 17:25 - Leadership and agent roles 20:04 - Final reflections --- Join us at AI Engineer Europe, February 17–19, 2027 at ExCeL London. Get tickets → https://ai.engineer/europe/2027 Read the transcript on the official AI Engineer talk page: https://ai.engineer/talks/SRhXgeNluIk-software-factories-escape-from-trash-mountain ---",
-      "summary": "Steve Yegge探讨了软件工厂模式下代码堆积的问题，并提出了如何通过管理Agent和上下文来避免“垃圾山”。",
-      "url": "https://www.youtube.com/watch?v=SRhXgeNluIk",
-      "canonicalUrl": "https://www.youtube.com/watch?v=SRhXgeNluIk",
-      "videoId": "SRhXgeNluIk",
-      "ts": 1795528811000,
-      "publishedAt": "2026-11-24T14:00:11.000Z",
-      "youtubePublishedAt": "2026-11-24T14:00:11.000Z",
-      "playlistVideoPublishedAt": "2026-11-24T14:00:11.000Z",
-      "playlistAddedAt": "2026-11-24T14:00:11.000Z",
-      "youtubeState": "available",
-      "liveBroadcastContent": "none",
-      "scheduledStartTime": "",
-      "actualStartTime": "",
-      "actualEndTime": "",
-      "youtubeUploadStatus": "processed",
-      "likes": 1212,
-      "views": 123966,
-      "duration": "21:23",
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795534904250,
-      "availabilityUpdatedAt": "2026-12-24T12:17:02.204Z",
-      "signals": {
-        "localScore": 62,
-        "reasons": [
-          "curated source +8",
-          "fresh +15",
-          "topic fit +13",
-          "visualizable +8",
-          "客户营销 -4"
-        ],
-        "topics": [
-          "agents",
-          "research"
-        ]
-      },
-      "summaryZh": "Steve Yegge探讨了软件工厂模式下代码堆积的问题，并提出了如何通过管理Agent和上下文来避免“垃圾山”。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-25T01:21:13.164Z"
-    },
-    {
-      "id": "article:616293296550946fa78f0e19",
-      "source": "Google DeepMind",
-      "sourceGroup": "Google DeepMind",
-      "sourceType": "official",
-      "sourcePriority": 1,
-      "sourceTags": [
-        "Google DeepMind"
-      ],
-      "kind": "blog",
-      "author": "Google DeepMind",
-      "subtitle": "Google DeepMind",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "text": "",
-      "excerpt": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "contentLength": 95,
-      "summary": "Google Antigravity 引入质谱分析技能，助力科学家解读串联质谱数据。",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-      "canonicalUrl": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-      "ts": 1795525673000,
-      "likes": 0,
-      "full": false,
-      "categories": [],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795654573356,
-      "signals": {
-        "localScore": 47,
-        "reasons": [
-          "official source +15",
-          "fresh +12"
-        ],
-        "topics": []
-      },
-      "summaryZh": "Google Antigravity 引入质谱分析技能，助力科学家解读串联质谱数据。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-27T04:56:23.668Z"
-    },
-    {
-      "id": "article:ac2f786b30f6d45772c42167",
-      "source": "OpenAI News",
-      "sourceGroup": "OpenAI",
-      "sourceType": "official",
-      "sourcePriority": 0.88,
-      "sourceTags": [
-        "OpenAI News"
-      ],
-      "kind": "blog",
-      "author": "OpenAI News",
-      "subtitle": "OpenAI",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "text": "",
-      "excerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "contentLength": 135,
-      "summary": "GPT-6模型展示了在蛋白质结构和序列设计方面的内在能力，实验室测试证实了其在多个目标上的结合证据。",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "canonicalUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "ts": 1795525200000,
-      "likes": 0,
-      "full": false,
-      "categories": [
-        "Science"
-      ],
-      "fullSummary": "",
-      "editorial": null,
-      "firstSeen": 1795569661510,
-      "signals": {
-        "localScore": 66,
-        "reasons": [
-          "official source +15",
-          "fresh +15",
-          "topic fit +14",
-          "visualizable +4"
-        ],
-        "topics": [
-          "science",
-          "reasoning"
-        ]
-      },
-      "summaryZh": "GPT-6模型展示了在蛋白质结构和序列设计方面的内在能力，实验室测试证实了其在多个目标上的结合证据。",
-      "summaryLanguage": "zh",
-      "summaryTranslatedAt": "2026-11-25T01:21:13.164Z"
     }
   ]
 }
